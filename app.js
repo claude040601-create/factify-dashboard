@@ -111,38 +111,45 @@ function renderMiles(){
 /* ---------- Upload calendar (ticks itself when a post goes live) ---------- */
 function renderCal(){
   const box = $('cal');
-  const plan = (typeof SCHEDULE !== 'undefined' && SCHEDULE) || [];
+  const plan = ((typeof SCHEDULE !== 'undefined' && SCHEDULE) || []).slice().sort((x, y) => (x.date + (x.time || '19:15')).localeCompare(y.date + (y.time || '19:15')));
   if (!plan.length){ box.innerHTML = '<div class="empty">No upload plan loaded.</div>'; return; }
-  const ytD = new Set([...((yt && yt.videos) || []).map(v => v.published), ...Object.values((yt && yt.videoHistory) || {}).map(h => h.published)].filter(Boolean).map(istDay));
+  const pubs = new Map();
+  [...((yt && yt.videos) || []).map(v => v.published), ...Object.values((yt && yt.videoHistory) || {}).map(h => h.published)].filter(Boolean).forEach(iso => pubs.set(iso.slice(0, 16), istDay(iso)));
+  const ytCount = {}; for (const d of pubs.values()) ytCount[d] = (ytCount[d] || 0) + 1;
   const now = istNow(), today = now.toISOString().slice(0, 10), hm = now.toISOString().slice(11, 16);
-  const byDay = {}; plan.forEach(p => byDay[p.date] = p);
+  const byDay = {}; plan.forEach(p => (byDay[p.date] = byDay[p.date] || []).push(p));
+  const isSched = p => /^(Scheduled|Posted)$/i.test(p.status || '');
   const state = p => {
-    if (ytD.has(p.date)) return {k: 'done'};
+    if ((ytCount[p.date] || 0) > byDay[p.date].indexOf(p)) return {k: 'done'};
     if (p.date < today) return {k: 'miss'};
     if (p.date === today) return {k: hm >= (p.time || '19:15') ? 'late' : 'today'};
-    return {k: /^(Scheduled|Posted)$/i.test(p.status || '') ? 'sched' : 'soon'};
+    return {k: isSched(p) ? 'sched' : 'soon'};
   };
   const t12 = t => { const [h, m] = (t || '19:15').split(':').map(Number); return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+  const dayState = ps => { const ks = ps.map(p => state(p).k); for (const k of ['miss', 'late', 'today']) if (ks.includes(k)) return k; if (ks.every(k => k === 'done')) return 'done'; if (ks.every(k => k === 'done' || k === 'sched')) return 'sched'; return 'soon'; };
   let posted = 0, missed = 0, streak = 0, sched = 0, unsched = 0;
   plan.forEach(p => { const k = state(p).k; if (k === 'done') posted++; if (k === 'miss') missed++; if (k === 'sched') sched++; if (k === 'soon') unsched++; });
-  for (const p of [...plan].reverse()){ if (p.date > today) continue; const k = state(p).k; if (k === 'done') streak++; else if (k === 'today') continue; else break; }
+  for (const ds of Object.keys(byDay).sort().reverse()){ if (ds > today) continue; const k = dayState(byDay[ds]); if (k === 'done') streak++; else if (ds === today) continue; else break; }
   const first = new Date(plan[0].date + 'T00:00:00Z'), last = new Date(plan[plan.length - 1].date + 'T00:00:00Z');
   const d = new Date(first); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  const lbl = {done: 'posted', miss: 'missed', today: 'goes live today', late: 'due now', sched: 'scheduled', soon: 'not scheduled yet'};
   let cells = '';
   for (let n = 0; d <= last || n % 7; n++, d.setUTCDate(d.getUTCDate() + 1)){
-    const ds = d.toISOString().slice(0, 10), p = byDay[ds], dn = d.getUTCDate();
-    if (!p){ cells += '<div class="cal-c off"><span class="cal-o"></span></div>'; continue; }
-    const s = state(p);
-    const tip = `${dshort(ds + 'T00:00:00')} · #${p.n} ${p.title || ''}` + {done: ' — posted', miss: ' — missed', today: ` — goes live at ${t12(p.time)}`, late: ' — due now', sched: ` — scheduled for ${t12(p.time)}`, soon: ` — not scheduled yet (${p.status || 'idea'})`}[s.k];
-    const mark = s.k === 'done' ? '✓' : s.k === 'miss' ? '✕' : s.k === 'late' ? '!' : dn;
-    cells += `<div class="cal-c ${s.k}"><span class="cal-o" title="${esc(tip)}" aria-label="${esc(tip)}">${mark}</span></div>`;
+    const ds = d.toISOString().slice(0, 10), ps = byDay[ds], dn = d.getUTCDate();
+    if (!ps){ cells += '<div class="cal-c off"><span class="cal-o"></span></div>'; continue; }
+    const k = dayState(ps);
+    const tip = dshort(ds + 'T00:00:00') + ' · ' + ps.map(p => `#${p.n} ${p.title || ''} at ${t12(p.time)} (${lbl[state(p).k]})`).join(' · ');
+    const mark = k === 'done' ? '✓' : k === 'miss' ? '✕' : k === 'late' ? '!' : dn;
+    const two = ps.length > 1 ? `<sup style="position:absolute;top:-4px;right:-4px;font:600 9px/14px Inter,sans-serif;min-width:14px;height:14px;border-radius:7px;background:${C.y};color:${C.ink};text-align:center">${ps.length}</sup>` : '';
+    cells += `<div class="cal-c ${k}"><span class="cal-o" style="position:relative" title="${esc(tip)}" aria-label="${esc(tip)}">${mark}${two}</span></div>`;
   }
   $('calSub').textContent = `${posted} posted · ${sched} scheduled${unsched ? ' · ' + unsched + ' to schedule' : ''}${missed ? ' · ' + missed + ' missed' : ''}${streak > 1 ? ' · 🔥 ' + streak + '-day streak' : ''}`;
   const next = plan.find(p => p.date > today || (p.date === today && state(p).k !== 'done'));
+  const gapI = plan.findIndex(p => p.date > today && !isSched(p)), gap = gapI >= 0 ? plan[gapI] : null, prev = gapI > 0 ? plan[gapI - 1] : null;
   box.innerHTML = `<div class="cal-g">${['M','T','W','T','F','S','S'].map(w => `<div class="cal-w">${w}</div>`).join('')}${cells}</div>
-    <div class="cal-key"><span><i style="background:${C.ink}"></i>Posted</span><span><i style="background:${C.y}"></i>Today</span><span><i style="box-shadow:inset 0 0 0 2px ${C.ink}"></i>Scheduled</span><span><i style="background:${C.soft}"></i>Not scheduled yet</span><span><i style="box-shadow:inset 0 0 0 2px ${C.miss}"></i>Missed</span></div>
-    ${next ? `<div class="cal-next">Next up: <b>#${next.n} ${esc(next.title)}</b> · ${next.date === today ? 'today' : dshort(next.date + 'T00:00:00')} at ${t12(next.time)} · ${/^(Scheduled|Posted)$/i.test(next.status || '') ? '✅ scheduled' : '⚠️ not scheduled yet'}</div>` : ''}
-    ${(() => { const firstGap = plan.find(p => p.date > today && !/^(Scheduled|Posted)$/i.test(p.status || '')); return firstGap ? `<div class="cal-gap">Scheduled up to ${dshort(plan.filter(p => p.date < firstGap.date).pop().date + 'T00:00:00')}. Schedule <b>#${firstGap.n}</b> before ${dshort(firstGap.date + 'T00:00:00')}, ${t12(firstGap.time)}.</div>` : ''; })()}`;
+    <div class="cal-key"><span><i style="background:${C.ink}"></i>Posted</span><span><i style="background:${C.y}"></i>Today</span><span><i style="box-shadow:inset 0 0 0 2px ${C.ink}"></i>Scheduled</span><span><i style="background:${C.soft}"></i>Not scheduled yet</span><span><i style="box-shadow:inset 0 0 0 2px ${C.miss}"></i>Missed</span><span><i style="background:${C.y};border-radius:50%;width:10px;height:10px"></i>2 Shorts that day</span></div>
+    ${next ? `<div class="cal-next">Next up: <b>#${next.n} ${esc(next.title)}</b> · ${next.date === today ? 'today' : dshort(next.date + 'T00:00:00')} at ${t12(next.time)} · ${isSched(next) ? '✅ scheduled' : '⚠️ not scheduled yet'}</div>` : ''}
+    ${gap ? `<div class="cal-gap">Scheduled up to ${prev ? dshort(prev.date + 'T00:00:00') + ', ' + t12(prev.time) : 'nothing yet'}. Schedule <b>#${gap.n}</b> before ${dshort(gap.date + 'T00:00:00')}, ${t12(gap.time)}.</div>` : ''}`;
 }
 
 /* ---------- Video performance ---------- */
@@ -190,8 +197,9 @@ function bestBlock(title, cls, items){
 }
 function renderBest(){
   const vh = (yt && yt.videoHistory) || {};
-  const ytItems = ((yt && yt.videos) || []).map(v => ({published: v.published, v: vh[v.id] && vh[v.id].first24})).filter(x => x.v != null);
+  const ytItems = Object.values(vh).map(h => ({published: h.published, v: h.first24})).filter(x => x.published && x.v != null);
   $('best').innerHTML = bestBlock('YouTube Shorts', 'yt', ytItems) +
+    (istNow().toISOString().slice(0, 10) <= '2026-12-06' ? '<p class="bt-note" style="grid-column:1/-1"><b>Time test running 30 Nov – 5 Dec:</b> 2 Shorts a day across 9:00 AM, 1:00 PM, 7:15 PM and 9:30 PM, 3 uploads each. Once all four times have 3 uploads, the winner gets the Best tag.</p>' : '') +
     '<p class="bt-note" style="grid-column:1/-1">Each bar is the typical (middle) first-day views for uploads at that time, so one viral video can\'t skew it. A time needs at least 3 uploads before it can be called Best. Your hook still matters more than the clock.</p>';
 }
 
