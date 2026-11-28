@@ -119,11 +119,12 @@ function renderCal(){
   const state = p => {
     if (ytD.has(p.date)) return {k: 'done'};
     if (p.date < today) return {k: 'miss'};
-    if (p.date === today) return {k: hm >= (p.time || '17:30') ? 'late' : 'today'};
-    return {k: 'soon'};
+    if (p.date === today) return {k: hm >= (p.time || '19:15') ? 'late' : 'today'};
+    return {k: /^(Scheduled|Posted)$/i.test(p.status || '') ? 'sched' : 'soon'};
   };
-  let posted = 0, missed = 0, streak = 0;
-  plan.forEach(p => { const k = state(p).k; if (k === 'done') posted++; if (k === 'miss') missed++; });
+  const t12 = t => { const [h, m] = (t || '19:15').split(':').map(Number); return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+  let posted = 0, missed = 0, streak = 0, sched = 0, unsched = 0;
+  plan.forEach(p => { const k = state(p).k; if (k === 'done') posted++; if (k === 'miss') missed++; if (k === 'sched') sched++; if (k === 'soon') unsched++; });
   for (const p of [...plan].reverse()){ if (p.date > today) continue; const k = state(p).k; if (k === 'done') streak++; else if (k === 'today') continue; else break; }
   const first = new Date(plan[0].date + 'T00:00:00Z'), last = new Date(plan[plan.length - 1].date + 'T00:00:00Z');
   const d = new Date(first); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
@@ -132,15 +133,16 @@ function renderCal(){
     const ds = d.toISOString().slice(0, 10), p = byDay[ds], dn = d.getUTCDate();
     if (!p){ cells += '<div class="cal-c off"><span class="cal-o"></span></div>'; continue; }
     const s = state(p);
-    const tip = `${dshort(ds + 'T00:00:00')} · #${p.n} ${p.title || ''}` + {done: ' — posted', miss: ' — missed', today: ` — due at ${p.time || '17:30'}`, late: ' — due now', soon: ''}[s.k];
+    const tip = `${dshort(ds + 'T00:00:00')} · #${p.n} ${p.title || ''}` + {done: ' — posted', miss: ' — missed', today: ` — goes live at ${t12(p.time)}`, late: ' — due now', sched: ` — scheduled for ${t12(p.time)}`, soon: ` — not scheduled yet (${p.status || 'idea'})`}[s.k];
     const mark = s.k === 'done' ? '✓' : s.k === 'miss' ? '✕' : s.k === 'late' ? '!' : dn;
     cells += `<div class="cal-c ${s.k}"><span class="cal-o" title="${esc(tip)}" aria-label="${esc(tip)}">${mark}</span></div>`;
   }
-  $('calSub').textContent = `${posted} of ${plan.length} posted${missed ? ' · ' + missed + ' missed' : ''}${streak > 1 ? ' · 🔥 ' + streak + '-day streak' : ''}`;
+  $('calSub').textContent = `${posted} posted · ${sched} scheduled${unsched ? ' · ' + unsched + ' to schedule' : ''}${missed ? ' · ' + missed + ' missed' : ''}${streak > 1 ? ' · 🔥 ' + streak + '-day streak' : ''}`;
   const next = plan.find(p => p.date > today || (p.date === today && state(p).k !== 'done'));
   box.innerHTML = `<div class="cal-g">${['M','T','W','T','F','S','S'].map(w => `<div class="cal-w">${w}</div>`).join('')}${cells}</div>
-    <div class="cal-key"><span><i style="background:${C.ink}"></i>Posted</span><span><i style="background:${C.y}"></i>Today</span><span><i style="box-shadow:inset 0 0 0 2px ${C.miss}"></i>Missed</span><span><i style="background:${C.soft}"></i>Planned</span></div>
-    ${next ? `<div class="cal-next">Next up: <b>#${next.n} ${esc(next.title)}</b> · ${next.date === today ? 'today' : dshort(next.date + 'T00:00:00')} at ${next.time || '17:30'}</div>` : ''}`;
+    <div class="cal-key"><span><i style="background:${C.ink}"></i>Posted</span><span><i style="background:${C.y}"></i>Today</span><span><i style="box-shadow:inset 0 0 0 2px ${C.ink}"></i>Scheduled</span><span><i style="background:${C.soft}"></i>Not scheduled yet</span><span><i style="box-shadow:inset 0 0 0 2px ${C.miss}"></i>Missed</span></div>
+    ${next ? `<div class="cal-next">Next up: <b>#${next.n} ${esc(next.title)}</b> · ${next.date === today ? 'today' : dshort(next.date + 'T00:00:00')} at ${t12(next.time)} · ${/^(Scheduled|Posted)$/i.test(next.status || '') ? '✅ scheduled' : '⚠️ not scheduled yet'}</div>` : ''}
+    ${(() => { const firstGap = plan.find(p => p.date > today && !/^(Scheduled|Posted)$/i.test(p.status || '')); return firstGap ? `<div class="cal-gap">Scheduled up to ${dshort(plan.filter(p => p.date < firstGap.date).pop().date + 'T00:00:00')}. Schedule <b>#${firstGap.n}</b> before ${dshort(firstGap.date + 'T00:00:00')}, ${t12(firstGap.time)}.</div>` : ''; })()}`;
 }
 
 /* ---------- Video performance ---------- */
