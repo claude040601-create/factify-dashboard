@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T15:10:05.148Z",
+ "updatedAt": "2026-11-28T15:10:16.176Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 9,
-  "views": 5286,
+  "views": 5865,
   "videos": 15
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Cleopatra Hamare Zyada Paas Thi, Pyramid Ke Nahi! 👑🔺 #shorts",
    "published": "2026-11-28T13:45:11Z",
    "thumb": "https://i.ytimg.com/vi/qvsoQToPNaM/mqdefault.jpg",
-   "views": 69,
+   "views": 89,
    "likes": 1,
    "comments": 0
   },
@@ -34,7 +34,7 @@
    "title": "Pet Khud Ko Kyun Nahi Pachata? 🧪🛡️ #shorts",
    "published": "2026-11-26T13:45:30Z",
    "thumb": "https://i.ytimg.com/vi/GWtJiDtE1oc/mqdefault.jpg",
-   "views": 557,
+   "views": 558,
    "likes": 8,
    "comments": 0
   },
@@ -198,7 +198,7 @@
   },
   "2026-11-28": {
    "subs": 9,
-   "views": 5286,
+   "views": 5865,
    "videos": 15
   }
  },
@@ -864,7 +864,7 @@
      "comments": 0
     },
     "2026-11-28": {
-     "views": 557,
+     "views": 558,
      "likes": 8,
      "comments": 0
     }
@@ -895,7 +895,7 @@
    "published": "2026-11-28T13:45:11Z",
    "daily": {
     "2026-11-28": {
-     "views": 69,
+     "views": 89,
      "likes": 1,
      "comments": 0
     }
