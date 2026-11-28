@@ -21,7 +21,6 @@ jobs:
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           YT_HANDLE: ${{ vars.YT_HANDLE }}
-          IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: |
           git config user.name "stats-bot"
           git config user.email "stats-bot@users.noreply.github.com"
@@ -29,9 +28,7 @@ jobs:
             echo "::group::Round $i ($(TZ=Asia/Kolkata date +%H:%M) IST)"
             git pull --rebase --quiet || true
             node scripts/fetch-stats.mjs || echo "YouTube fetch failed this round"
-            node scripts/fetch-instagram.mjs || echo "Instagram fetch failed this round"   # never blocks YouTube
             git add data.json
-            if [ -f data-ig.json ]; then git add data-ig.json; fi
             if ! git diff --staged --quiet; then
               git commit -m "Update stats" --quiet
               git pull --rebase --quiet && git push --quiet || echo "Push failed this round"
