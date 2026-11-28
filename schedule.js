@@ -1,4 +1,4 @@
-/* Upload plan from Factify_Hindi_Tracker.xlsx. status: Posted / Scheduled (uploaded + scheduled on YouTube) / Ready / Script */
+/* Upload plan from Factify_Hindi_Tracker.xlsx. 30 Nov - 5 Dec: time test, 2 Shorts/day. status: Posted / Scheduled (uploaded + scheduled on YouTube) / Ready / Script */
 const SCHEDULE = [
 {"n":1,"date":"2026-11-14","time":"17:30","title":"Agar Earth 1 Second Ke Liye Ruk Jaaye","status":"Posted"},
 {"n":2,"date":"2026-11-15","time":"17:30","title":"Chai India Mein Kaise Aayi?","status":"Posted"},
@@ -16,16 +16,16 @@ const SCHEDULE = [
 {"n":14,"date":"2026-11-27","time":"19:15","title":"Kela Berry Hai, Strawberry Nahi!","status":"Scheduled"},
 {"n":15,"date":"2026-11-28","time":"19:15","title":"Cleopatra Hamare Zyada Paas Thi, Pyramid Ke Nahi!","status":"Scheduled"},
 {"n":16,"date":"2026-11-29","time":"19:15","title":"Bachche Ki Haddiyan Badon Se Zyada Hoti Hain!","status":"Scheduled"},
-{"n":17,"date":"2026-11-30","time":"19:15","title":"Oxford University Aztec Empire Se Bhi Purani!","status":"Ready"},
-{"n":18,"date":"2026-12-01","time":"19:15","title":"Saturn Paani Mein Tair Sakta Hai!","status":"Ready"},
-{"n":19,"date":"2026-12-02","time":"19:15","title":"Is Ek Number Ko Hata Do… Internet BAND!","status":"Ready"},
-{"n":20,"date":"2026-12-03","time":"19:15","title":"Shutarmurg Ki Aankh Uske Dimaag Se Badi!","status":"Script"},
-{"n":21,"date":"2026-12-04","time":"19:15","title":"Eiffel Tower Garmi Mein Lamba Ho Jaata Hai!","status":"Script"},
-{"n":22,"date":"2026-12-05","time":"19:15","title":"Ek Baadal Ka Wazan 5 Lakh Kilo!","status":"Script"},
-{"n":23,"date":"2026-12-06","time":"19:15","title":"Chess Ka Janam Bharat Mein Hua!","status":"Script"},
-{"n":24,"date":"2026-12-07","time":"19:15","title":"Koala Ke Fingerprints Insaan Jaise!","status":"Script"},
-{"n":25,"date":"2026-12-08","time":"19:15","title":"Bijli Suraj Se 5 Guna Garam!","status":"Script"},
-{"n":26,"date":"2026-12-09","time":"19:15","title":"Duniya Ki Pehli Photo Mein Ghanton Lage!","status":"Script"},
-{"n":27,"date":"2026-12-10","time":"19:15","title":"Hummingbird Ulta Bhi Udd Sakti Hai!","status":"Script"},
-{"n":28,"date":"2026-12-11","time":"19:15","title":"Duniya Ka Sabse Bada Registan Barf Ka Hai!","status":"Script"}
+{"n":17,"date":"2026-11-30","time":"09:00","title":"Oxford University Aztec Empire Se Bhi Purani!","status":"Ready"},
+{"n":18,"date":"2026-11-30","time":"19:15","title":"Saturn Paani Mein Tair Sakta Hai!","status":"Ready"},
+{"n":19,"date":"2026-12-01","time":"13:00","title":"Is Ek Number Ko Hata Do… Internet BAND!","status":"Ready"},
+{"n":20,"date":"2026-12-01","time":"21:30","title":"Shutarmurg Ki Aankh Uske Dimaag Se Badi!","status":"Script"},
+{"n":21,"date":"2026-12-02","time":"09:00","title":"Eiffel Tower Garmi Mein Lamba Ho Jaata Hai!","status":"Script"},
+{"n":22,"date":"2026-12-02","time":"21:30","title":"Ek Baadal Ka Wazan 5 Lakh Kilo!","status":"Script"},
+{"n":23,"date":"2026-12-03","time":"13:00","title":"Chess Ka Janam Bharat Mein Hua!","status":"Script"},
+{"n":24,"date":"2026-12-03","time":"19:15","title":"Koala Ke Fingerprints Insaan Jaise!","status":"Script"},
+{"n":25,"date":"2026-12-04","time":"09:00","title":"Bijli Suraj Se 5 Guna Garam!","status":"Script"},
+{"n":26,"date":"2026-12-04","time":"21:30","title":"Duniya Ki Pehli Photo Mein Ghanton Lage!","status":"Script"},
+{"n":27,"date":"2026-12-05","time":"13:00","title":"Hummingbird Ulta Bhi Udd Sakti Hai!","status":"Script"},
+{"n":28,"date":"2026-12-05","time":"19:15","title":"Duniya Ka Sabse Bada Registan Barf Ka Hai!","status":"Script"}
 ];
