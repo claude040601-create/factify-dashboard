@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T16:50:55.092Z",
+ "updatedAt": "2026-11-28T16:51:04.516Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 9,
-  "views": 5865,
+  "views": 5286,
   "videos": 15
  },
  "videos": [
@@ -43,7 +43,7 @@
    "title": "Pehla Computer Bug Ek Asli Keeda Tha! 🐛💻 #shorts",
    "published": "2026-11-25T13:45:02Z",
    "thumb": "https://i.ytimg.com/vi/c54Hl5Kv5Z4/mqdefault.jpg",
-   "views": 435,
+   "views": 431,
    "likes": 7,
    "comments": 0
   },
@@ -198,7 +198,7 @@
   },
   "2026-11-28": {
    "subs": 9,
-   "views": 5865,
+   "views": 5286,
    "videos": 15
   }
  },
@@ -841,7 +841,7 @@
      "comments": 0
     },
     "2026-11-28": {
-     "views": 435,
+     "views": 431,
      "likes": 7,
      "comments": 0
     }
