@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T18:26:50.053Z",
+ "updatedAt": "2026-11-29T18:36:51.981Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Bachche Ki Haddiyan Badon Se Zyada Hoti Hain! 🦴 #shorts",
    "published": "2026-11-29T13:45:25Z",
    "thumb": "https://i.ytimg.com/vi/Um34sQSUQi8/mqdefault.jpg",
-   "views": 396,
+   "views": 401,
    "likes": 3,
    "comments": 0
   },
@@ -202,6 +202,11 @@
    "videos": 15
   },
   "2026-11-29": {
+   "subs": 9,
+   "views": 6117,
+   "videos": 16
+  },
+  "2026-11-30": {
    "subs": 9,
    "views": 6117,
    "videos": 16
@@ -558,6 +563,11 @@
      "views": 422,
      "likes": 4,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 422,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 376,
@@ -621,6 +631,11 @@
      "views": 117,
      "likes": 2,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 117,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 104,
@@ -679,6 +694,11 @@
      "views": 41,
      "likes": 2,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 41,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 40,
@@ -732,6 +752,11 @@
      "views": 98,
      "likes": 5,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 98,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 59,
@@ -780,6 +805,11 @@
      "views": 225,
      "likes": 4,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 225,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 123,
@@ -823,6 +853,11 @@
      "views": 118,
      "likes": 2,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 118,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 112,
@@ -861,6 +896,11 @@
      "views": 445,
      "likes": 4,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 445,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 410,
@@ -894,6 +934,11 @@
      "views": 435,
      "likes": 7,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 435,
+     "likes": 7,
+     "comments": 0
     }
    },
    "first24": 400,
@@ -922,6 +967,11 @@
      "views": 563,
      "likes": 9,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 563,
+     "likes": 9,
+     "comments": 0
     }
    },
    "first24": 454,
@@ -945,6 +995,11 @@
      "views": 1276,
      "likes": 16,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 1276,
+     "likes": 16,
+     "comments": 0
     }
    },
    "first24": 1252,
@@ -963,6 +1018,11 @@
      "views": 233,
      "likes": 3,
      "comments": 0
+    },
+    "2026-11-30": {
+     "views": 233,
+     "likes": 3,
+     "comments": 0
     }
    },
    "first24": 233,
@@ -974,6 +1034,11 @@
    "daily": {
     "2026-11-29": {
      "views": 396,
+     "likes": 3,
+     "comments": 0
+    },
+    "2026-11-30": {
+     "views": 401,
      "likes": 3,
      "comments": 0
     }
