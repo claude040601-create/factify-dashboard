@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T13:38:30.172Z",
+ "updatedAt": "2026-11-29T13:54:44.520Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 9,
   "views": 6117,
-  "videos": 15
+  "videos": 16
  },
  "videos": [
+  {
+   "id": "Um34sQSUQi8",
+   "title": "Bachche Ki Haddiyan Badon Se Zyada Hoti Hain! 🦴 #shorts",
+   "published": "2026-11-29T13:45:25Z",
+   "thumb": "https://i.ytimg.com/vi/Um34sQSUQi8/mqdefault.jpg",
+   "views": 42,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "qvsoQToPNaM",
    "title": "Cleopatra Hamare Zyada Paas Thi, Pyramid Ke Nahi! 👑🔺 #shorts",
@@ -109,15 +118,6 @@
    "views": 422,
    "likes": 4,
    "comments": 0
-  },
-  {
-   "id": "z_srJugzV8M",
-   "title": "Jeans Ki Chhoti Pocket Kis Liye Hai? 👖🤔 #shorts",
-   "published": "2026-11-17T12:00:33Z",
-   "thumb": "https://i.ytimg.com/vi/z_srJugzV8M/mqdefault.jpg",
-   "views": 567,
-   "likes": 7,
-   "comments": 0
   }
  ],
  "history": {
@@ -204,7 +204,7 @@
   "2026-11-29": {
    "subs": 9,
    "views": 6117,
-   "videos": 15
+   "videos": 16
   }
  },
  "videoHistory": {
@@ -962,6 +962,19 @@
     "2026-11-29": {
      "views": 233,
      "likes": 2,
+     "comments": 0
+    }
+   },
+   "first24": 233,
+   "first24Missed": false
+  },
+  "Um34sQSUQi8": {
+   "title": "Bachche Ki Haddiyan Badon Se Zyada Hoti Hain! 🦴 #shorts",
+   "published": "2026-11-29T13:45:25Z",
+   "daily": {
+    "2026-11-29": {
+     "views": 42,
+     "likes": 0,
      "comments": 0
     }
    },
