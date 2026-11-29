@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:46:28.483Z",
+ "updatedAt": "2026-11-29T17:56:30.410Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,8 +16,8 @@
    "title": "Bachche Ki Haddiyan Badon Se Zyada Hoti Hain! 🦴 #shorts",
    "published": "2026-11-29T13:45:25Z",
    "thumb": "https://i.ytimg.com/vi/Um34sQSUQi8/mqdefault.jpg",
-   "views": 238,
-   "likes": 4,
+   "views": 351,
+   "likes": 3,
    "comments": 0
   },
   {
@@ -25,7 +25,7 @@
    "title": "Cleopatra Hamare Zyada Paas Thi, Pyramid Ke Nahi! 👑🔺 #shorts",
    "published": "2026-11-28T13:45:11Z",
    "thumb": "https://i.ytimg.com/vi/qvsoQToPNaM/mqdefault.jpg",
-   "views": 233,
+   "views": 234,
    "likes": 3,
    "comments": 0
   },
@@ -34,7 +34,7 @@
    "title": "Kela Berry Hai, Strawberry Nahi! 🍌🍓 #shorts",
    "published": "2026-11-27T13:45:38Z",
    "thumb": "https://i.ytimg.com/vi/oBRaNRECYDw/mqdefault.jpg",
-   "views": 1271,
+   "views": 1276,
    "likes": 16,
    "comments": 0
   },
@@ -942,7 +942,7 @@
      "comments": 0
     },
     "2026-11-29": {
-     "views": 1271,
+     "views": 1276,
      "likes": 16,
      "comments": 0
     }
@@ -960,7 +960,7 @@
      "comments": 0
     },
     "2026-11-29": {
-     "views": 233,
+     "views": 234,
      "likes": 3,
      "comments": 0
     }
@@ -973,8 +973,8 @@
    "published": "2026-11-29T13:45:25Z",
    "daily": {
     "2026-11-29": {
-     "views": 238,
-     "likes": 4,
+     "views": 351,
+     "likes": 3,
      "comments": 0
     }
    },
