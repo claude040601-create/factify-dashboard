@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T03:30:05.497Z",
+ "updatedAt": "2026-11-30T03:40:08.062Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 9,
   "views": 6131,
-  "videos": 16
+  "videos": 17
  },
  "videos": [
+  {
+   "id": "CDiOXcfMJoU",
+   "title": "Oxford University Aztec Empire Se Bhi Purani! 🎓 #shorts",
+   "published": "2026-11-30T03:30:37Z",
+   "thumb": "https://i.ytimg.com/vi/CDiOXcfMJoU/mqdefault.jpg",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "Um34sQSUQi8",
    "title": "Bachche Ki Haddiyan Badon Se Zyada Hoti Hain! 🦴 #shorts",
@@ -109,15 +118,6 @@
    "views": 117,
    "likes": 2,
    "comments": 0
-  },
-  {
-   "id": "LkzW5o9JwPw",
-   "title": "Ketchup Pehle DAWAI Thi?! 💊🍅 #shorts",
-   "published": "2026-11-18T12:00:25Z",
-   "thumb": "https://i.ytimg.com/vi/LkzW5o9JwPw/mqdefault.jpg",
-   "views": 422,
-   "likes": 4,
-   "comments": 0
   }
  ],
  "history": {
@@ -209,7 +209,7 @@
   "2026-11-30": {
    "subs": 9,
    "views": 6131,
-   "videos": 16
+   "videos": 17
   }
  },
  "videoHistory": {
@@ -1040,6 +1040,19 @@
     "2026-11-30": {
      "views": 556,
      "likes": 3,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "CDiOXcfMJoU": {
+   "title": "Oxford University Aztec Empire Se Bhi Purani! 🎓 #shorts",
+   "published": "2026-11-30T03:30:37Z",
+   "daily": {
+    "2026-11-30": {
+     "views": 1,
+     "likes": 0,
      "comments": 0
     }
    },
