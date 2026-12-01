@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T06:29:02.218Z",
+ "updatedAt": "2026-12-01T07:51:22.359Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 10,
   "views": 6797,
-  "videos": 18
+  "videos": 19
  },
  "videos": [
+  {
+   "id": "uUtE6yAkQfE",
+   "title": "Is Ek Number Ko Hata Do… Internet BAND! 0️⃣🇮🇳 #shorts",
+   "published": "2026-12-01T07:30:04Z",
+   "thumb": "https://i.ytimg.com/vi/uUtE6yAkQfE/mqdefault.jpg",
+   "views": 77,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "bTaMd4RiAXI",
    "title": "Saturn Paani Mein Tair Sakta Hai! 🪐💧 #shorts",
@@ -109,15 +118,6 @@
    "views": 98,
    "likes": 5,
    "comments": 0
-  },
-  {
-   "id": "EtvCbh3AZNI",
-   "title": "Shahad Kabhi Kharab Kyun Nahi Hota? 🍯 #shorts",
-   "published": "2026-11-20T12:00:20Z",
-   "thumb": "https://i.ytimg.com/vi/EtvCbh3AZNI/mqdefault.jpg",
-   "views": 41,
-   "likes": 2,
-   "comments": 0
   }
  ],
  "history": {
@@ -214,7 +214,7 @@
   "2026-12-01": {
    "subs": 10,
    "views": 6797,
-   "videos": 18
+   "videos": 19
   }
  },
  "videoHistory": {
@@ -1130,6 +1130,19 @@
     },
     "2026-12-01": {
      "views": 0,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "uUtE6yAkQfE": {
+   "title": "Is Ek Number Ko Hata Do… Internet BAND! 0️⃣🇮🇳 #shorts",
+   "published": "2026-12-01T07:30:04Z",
+   "daily": {
+    "2026-12-01": {
+     "views": 77,
      "likes": 0,
      "comments": 0
     }
