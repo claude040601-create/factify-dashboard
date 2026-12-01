@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T15:43:31.818Z",
+ "updatedAt": "2026-12-01T16:46:02.352Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,15 +8,24 @@
  "latest": {
   "subs": 10,
   "views": 6797,
-  "videos": 19
+  "videos": 20
  },
  "videos": [
+  {
+   "id": "QuNrrsAd5nw",
+   "title": "Shutarmurg Ki Aankh Uske Dimaag Se Badi! 🐦👁️ #shorts",
+   "published": "2026-12-01T16:00:06Z",
+   "thumb": "https://i.ytimg.com/vi/QuNrrsAd5nw/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "uUtE6yAkQfE",
    "title": "Is Ek Number Ko Hata Do… Internet BAND! 0️⃣🇮🇳 #shorts",
    "published": "2026-12-01T07:30:04Z",
    "thumb": "https://i.ytimg.com/vi/uUtE6yAkQfE/mqdefault.jpg",
-   "views": 394,
+   "views": 398,
    "likes": 6,
    "comments": 0
   },
@@ -97,7 +106,7 @@
    "title": "Flamingo Gulabi Paida Nahi Hote! 🦩 #shorts",
    "published": "2026-11-23T13:45:18Z",
    "thumb": "https://i.ytimg.com/vi/hfOUDo46btk/mqdefault.jpg",
-   "views": 120,
+   "views": 121,
    "likes": 2,
    "comments": 0
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/TTjXFi0PJpA/mqdefault.jpg",
    "views": 225,
    "likes": 4,
-   "comments": 0
-  },
-  {
-   "id": "27UxyyFHlxI",
-   "title": "Shark Pedon Se Bhi Purane Hain! 🦈🌳 #shorts",
-   "published": "2026-11-21T12:00:39Z",
-   "thumb": "https://i.ytimg.com/vi/27UxyyFHlxI/mqdefault.jpg",
-   "views": 98,
-   "likes": 5,
    "comments": 0
   }
  ],
@@ -214,7 +214,7 @@
   "2026-12-01": {
    "subs": 10,
    "views": 6797,
-   "videos": 19
+   "videos": 20
   }
  },
  "videoHistory": {
@@ -880,7 +880,7 @@
      "comments": 0
     },
     "2026-12-01": {
-     "views": 120,
+     "views": 121,
      "likes": 2,
      "comments": 0
     }
@@ -1142,8 +1142,21 @@
    "published": "2026-12-01T07:30:04Z",
    "daily": {
     "2026-12-01": {
-     "views": 394,
+     "views": 398,
      "likes": 6,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "QuNrrsAd5nw": {
+   "title": "Shutarmurg Ki Aankh Uske Dimaag Se Badi! 🐦👁️ #shorts",
+   "published": "2026-12-01T16:00:06Z",
+   "daily": {
+    "2026-12-01": {
+     "views": 0,
+     "likes": 0,
      "comments": 0
     }
    },
