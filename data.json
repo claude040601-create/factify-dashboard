@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T10:05:50.551Z",
+ "updatedAt": "2026-12-02T10:15:52.900Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,8 +16,8 @@
    "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
    "published": "2026-12-02T03:30:25Z",
    "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
-   "views": 322,
-   "likes": 5,
+   "views": 330,
+   "likes": 6,
    "comments": 0
   },
   {
@@ -25,7 +25,7 @@
    "title": "Shutarmurg Ki Aankh Uske Dimaag Se Badi! 🐦👁️ #shorts",
    "published": "2026-12-01T16:00:06Z",
    "thumb": "https://i.ytimg.com/vi/QuNrrsAd5nw/mqdefault.jpg",
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comments": 0
   },
@@ -34,7 +34,7 @@
    "title": "Is Ek Number Ko Hata Do… Internet BAND! 0️⃣🇮🇳 #shorts",
    "published": "2026-12-01T07:30:04Z",
    "thumb": "https://i.ytimg.com/vi/uUtE6yAkQfE/mqdefault.jpg",
-   "views": 439,
+   "views": 443,
    "likes": 7,
    "comments": 0
   },
@@ -1202,7 +1202,7 @@
      "comments": 0
     },
     "2026-12-02": {
-     "views": 439,
+     "views": 443,
      "likes": 7,
      "comments": 0
     }
@@ -1220,7 +1220,7 @@
      "comments": 0
     },
     "2026-12-02": {
-     "views": 0,
+     "views": 1,
      "likes": 0,
      "comments": 0
     }
@@ -1233,8 +1233,8 @@
    "published": "2026-12-02T03:30:25Z",
    "daily": {
     "2026-12-02": {
-     "views": 322,
-     "likes": 5,
+     "views": 330,
+     "likes": 6,
      "comments": 0
     }
    },
