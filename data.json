@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T21:47:57.808Z",
+ "updatedAt": "2026-12-02T21:57:59.943Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 11,
-  "views": 7249,
+  "views": 7630,
   "videos": 22
  },
  "videos": [
@@ -25,7 +25,7 @@
    "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
    "published": "2026-12-02T03:30:25Z",
    "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
-   "views": 483,
+   "views": 482,
    "likes": 9,
    "comments": 0
   },
@@ -97,7 +97,7 @@
    "title": "Pet Khud Ko Kyun Nahi Pachata? 🧪🛡️ #shorts",
    "published": "2026-11-26T13:45:30Z",
    "thumb": "https://i.ytimg.com/vi/GWtJiDtE1oc/mqdefault.jpg",
-   "views": 567,
+   "views": 566,
    "likes": 10,
    "comments": 0
   },
@@ -223,7 +223,7 @@
   },
   "2026-12-03": {
    "subs": 11,
-   "views": 7249,
+   "views": 7630,
    "videos": 22
   }
  },
@@ -1059,7 +1059,7 @@
      "comments": 0
     },
     "2026-12-03": {
-     "views": 567,
+     "views": 566,
      "likes": 10,
      "comments": 0
     }
@@ -1293,7 +1293,7 @@
      "comments": 0
     },
     "2026-12-03": {
-     "views": 483,
+     "views": 482,
      "likes": 9,
      "comments": 0
     }
