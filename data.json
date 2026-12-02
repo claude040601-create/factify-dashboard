@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T16:14:50.765Z",
+ "updatedAt": "2026-12-02T16:24:53.127Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -25,7 +25,7 @@
    "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
    "published": "2026-12-02T03:30:25Z",
    "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
-   "views": 395,
+   "views": 422,
    "likes": 8,
    "comments": 0
   },
@@ -43,8 +43,8 @@
    "title": "Is Ek Number Ko Hata Do… Internet BAND! 0️⃣🇮🇳 #shorts",
    "published": "2026-12-01T07:30:04Z",
    "thumb": "https://i.ytimg.com/vi/uUtE6yAkQfE/mqdefault.jpg",
-   "views": 460,
-   "likes": 9,
+   "views": 480,
+   "likes": 10,
    "comments": 0
   },
   {
@@ -61,7 +61,7 @@
    "title": "Oxford University Aztec Empire Se Bhi Purani! 🎓 #shorts",
    "published": "2026-11-30T03:30:37Z",
    "thumb": "https://i.ytimg.com/vi/CDiOXcfMJoU/mqdefault.jpg",
-   "views": 20,
+   "views": 22,
    "likes": 2,
    "comments": 0
   },
@@ -1161,7 +1161,7 @@
      "comments": 0
     },
     "2026-12-02": {
-     "views": 20,
+     "views": 22,
      "likes": 2,
      "comments": 0
     }
@@ -1202,8 +1202,8 @@
      "comments": 0
     },
     "2026-12-02": {
-     "views": 460,
-     "likes": 9,
+     "views": 480,
+     "likes": 10,
      "comments": 0
     }
    },
@@ -1233,7 +1233,7 @@
    "published": "2026-12-02T03:30:25Z",
    "daily": {
     "2026-12-02": {
-     "views": 395,
+     "views": 422,
      "likes": 8,
      "comments": 0
     }
