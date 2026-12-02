@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T07:04:17.083Z",
+ "updatedAt": "2026-12-02T07:14:19.631Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 11,
-  "views": 7112,
+  "views": 7249,
   "videos": 21
  },
  "videos": [
@@ -34,7 +34,7 @@
    "title": "Is Ek Number Ko Hata Do… Internet BAND! 0️⃣🇮🇳 #shorts",
    "published": "2026-12-01T07:30:04Z",
    "thumb": "https://i.ytimg.com/vi/uUtE6yAkQfE/mqdefault.jpg",
-   "views": 436,
+   "views": 439,
    "likes": 7,
    "comments": 0
   },
@@ -218,7 +218,7 @@
   },
   "2026-12-02": {
    "subs": 11,
-   "views": 7112,
+   "views": 7249,
    "videos": 21
   }
  },
@@ -1202,7 +1202,7 @@
      "comments": 0
     },
     "2026-12-02": {
-     "views": 436,
+     "views": 439,
      "likes": 7,
      "comments": 0
     }
