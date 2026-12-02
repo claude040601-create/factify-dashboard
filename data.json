@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T03:26:03.955Z",
+ "updatedAt": "2026-12-02T04:44:36.669Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 11,
   "views": 7112,
-  "videos": 20
+  "videos": 21
  },
  "videos": [
+  {
+   "id": "jrRqu7IpIp4",
+   "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
+   "published": "2026-12-02T03:30:25Z",
+   "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
+   "views": 4,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "QuNrrsAd5nw",
    "title": "Shutarmurg Ki Aankh Uske Dimaag Se Badi! 🐦👁️ #shorts",
@@ -25,7 +34,7 @@
    "title": "Is Ek Number Ko Hata Do… Internet BAND! 0️⃣🇮🇳 #shorts",
    "published": "2026-12-01T07:30:04Z",
    "thumb": "https://i.ytimg.com/vi/uUtE6yAkQfE/mqdefault.jpg",
-   "views": 436,
+   "views": 438,
    "likes": 7,
    "comments": 0
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/hfOUDo46btk/mqdefault.jpg",
    "views": 121,
    "likes": 2,
-   "comments": 0
-  },
-  {
-   "id": "TTjXFi0PJpA",
-   "title": "Shampoo Ek Hindi Shabd Hai! 🧴🇮🇳 #shorts",
-   "published": "2026-11-22T13:45:11Z",
-   "thumb": "https://i.ytimg.com/vi/TTjXFi0PJpA/mqdefault.jpg",
-   "views": 225,
-   "likes": 4,
    "comments": 0
   }
  ],
@@ -219,7 +219,7 @@
   "2026-12-02": {
    "subs": 11,
    "views": 7112,
-   "videos": 20
+   "videos": 21
   }
  },
  "videoHistory": {
@@ -1202,7 +1202,7 @@
      "comments": 0
     },
     "2026-12-02": {
-     "views": 436,
+     "views": 438,
      "likes": 7,
      "comments": 0
     }
@@ -1221,6 +1221,19 @@
     },
     "2026-12-02": {
      "views": 0,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "jrRqu7IpIp4": {
+   "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
+   "published": "2026-12-02T03:30:25Z",
+   "daily": {
+    "2026-12-02": {
+     "views": 4,
      "likes": 0,
      "comments": 0
     }
