@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T07:24:21.958Z",
+ "updatedAt": "2026-12-02T07:34:24.359Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
    "published": "2026-12-02T03:30:25Z",
    "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
-   "views": 248,
+   "views": 249,
    "likes": 5,
    "comments": 0
   },
@@ -1207,7 +1207,7 @@
      "comments": 0
     }
    },
-   "first24": null,
+   "first24": 439,
    "first24Missed": false
   },
   "QuNrrsAd5nw": {
@@ -1233,7 +1233,7 @@
    "published": "2026-12-02T03:30:25Z",
    "daily": {
     "2026-12-02": {
-     "views": 248,
+     "views": 249,
      "likes": 5,
      "comments": 0
     }
