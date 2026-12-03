@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T18:27:16.121Z",
+ "updatedAt": "2026-12-03T18:37:18.209Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -25,7 +25,7 @@
    "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
    "published": "2026-12-03T07:30:18Z",
    "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
-   "views": 991,
+   "views": 1097,
    "likes": 10,
    "comments": 0
   },
@@ -222,6 +222,11 @@
    "videos": 22
   },
   "2026-12-03": {
+   "subs": 12,
+   "views": 7833,
+   "videos": 24
+  },
+  "2026-12-04": {
    "subs": 12,
    "views": 7833,
    "videos": 24
@@ -1062,6 +1067,11 @@
      "views": 569,
      "likes": 10,
      "comments": 0
+    },
+    "2026-12-04": {
+     "views": 569,
+     "likes": 10,
+     "comments": 0
     }
    },
    "first24": 454,
@@ -1105,6 +1115,11 @@
      "views": 1285,
      "likes": 18,
      "comments": 0
+    },
+    "2026-12-04": {
+     "views": 1285,
+     "likes": 18,
+     "comments": 0
     }
    },
    "first24": 1252,
@@ -1143,6 +1158,11 @@
      "views": 236,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-04": {
+     "views": 236,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 233,
@@ -1176,6 +1196,11 @@
      "views": 640,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-04": {
+     "views": 640,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 622,
@@ -1201,6 +1226,11 @@
      "comments": 0
     },
     "2026-12-03": {
+     "views": 23,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-04": {
      "views": 23,
      "likes": 2,
      "comments": 0
@@ -1232,6 +1262,11 @@
      "views": 2,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-04": {
+     "views": 2,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 0,
@@ -1252,6 +1287,11 @@
      "comments": 0
     },
     "2026-12-03": {
+     "views": 503,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-04": {
      "views": 503,
      "likes": 10,
      "comments": 0
@@ -1278,6 +1318,11 @@
      "views": 6,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-04": {
+     "views": 6,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 6,
@@ -1293,6 +1338,11 @@
      "comments": 0
     },
     "2026-12-03": {
+     "views": 544,
+     "likes": 11,
+     "comments": 0
+    },
+    "2026-12-04": {
      "views": 544,
      "likes": 11,
      "comments": 0
@@ -1314,6 +1364,11 @@
      "views": 3,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-04": {
+     "views": 3,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1327,6 +1382,11 @@
      "views": 991,
      "likes": 10,
      "comments": 0
+    },
+    "2026-12-04": {
+     "views": 1097,
+     "likes": 10,
+     "comments": 0
     }
    },
    "first24": null,
@@ -1337,6 +1397,11 @@
    "published": "2026-12-03T16:00:34Z",
    "daily": {
     "2026-12-03": {
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    "2026-12-04": {
      "views": 0,
      "likes": 0,
      "comments": 0
