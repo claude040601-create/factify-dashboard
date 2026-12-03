@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T07:22:02.050Z",
+ "updatedAt": "2026-12-03T07:32:04.210Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,16 +8,25 @@
  "latest": {
   "subs": 11,
   "views": 7630,
-  "videos": 22
+  "videos": 23
  },
  "videos": [
+  {
+   "id": "x8iOYSrbkcQ",
+   "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
+   "published": "2026-12-03T07:30:18Z",
+   "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "yU4GmTrUMak",
    "title": "Tumhare Sir Ke Upar 5 Lakh Kilo Paani! ☁️🐘 #shorts",
    "published": "2026-12-02T16:00:37Z",
    "thumb": "https://i.ytimg.com/vi/yU4GmTrUMak/mqdefault.jpg",
-   "views": 0,
-   "likes": 0,
+   "views": 1,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -97,7 +106,7 @@
    "title": "Pet Khud Ko Kyun Nahi Pachata? 🧪🛡️ #shorts",
    "published": "2026-11-26T13:45:30Z",
    "thumb": "https://i.ytimg.com/vi/GWtJiDtE1oc/mqdefault.jpg",
-   "views": 567,
+   "views": 568,
    "likes": 10,
    "comments": 0
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/c54Hl5Kv5Z4/mqdefault.jpg",
    "views": 444,
    "likes": 7,
-   "comments": 0
-  },
-  {
-   "id": "55qA7E5E-Ok",
-   "title": "Venus Par Suraj Pashchim Se Ugta Hai! 🪐🌅 #shorts",
-   "published": "2026-11-24T13:45:21Z",
-   "thumb": "https://i.ytimg.com/vi/55qA7E5E-Ok/mqdefault.jpg",
-   "views": 447,
-   "likes": 4,
    "comments": 0
   }
  ],
@@ -224,7 +224,7 @@
   "2026-12-03": {
    "subs": 11,
    "views": 7630,
-   "videos": 22
+   "videos": 23
   }
  },
  "videoHistory": {
@@ -1059,7 +1059,7 @@
      "comments": 0
     },
     "2026-12-03": {
-     "views": 567,
+     "views": 568,
      "likes": 10,
      "comments": 0
     }
@@ -1310,6 +1310,19 @@
      "likes": 0,
      "comments": 0
     },
+    "2026-12-03": {
+     "views": 1,
+     "likes": 1,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "x8iOYSrbkcQ": {
+   "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
+   "published": "2026-12-03T07:30:18Z",
+   "daily": {
     "2026-12-03": {
      "views": 0,
      "likes": 0,
