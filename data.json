@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T09:55:15.134Z",
+ "updatedAt": "2026-12-03T10:05:17.902Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 11,
-  "views": 7630,
+  "views": 7833,
   "videos": 23
  },
  "videos": [
@@ -16,8 +16,8 @@
    "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
    "published": "2026-12-03T07:30:18Z",
    "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
-   "views": 106,
-   "likes": 3,
+   "views": 29,
+   "likes": 1,
    "comments": 0
   },
   {
@@ -34,7 +34,7 @@
    "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
    "published": "2026-12-02T03:30:25Z",
    "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
-   "views": 497,
+   "views": 498,
    "likes": 10,
    "comments": 0
   },
@@ -223,7 +223,7 @@
   },
   "2026-12-03": {
    "subs": 11,
-   "views": 7630,
+   "views": 7833,
    "videos": 23
   }
  },
@@ -1293,7 +1293,7 @@
      "comments": 0
     },
     "2026-12-03": {
-     "views": 497,
+     "views": 498,
      "likes": 10,
      "comments": 0
     }
@@ -1324,8 +1324,8 @@
    "published": "2026-12-03T07:30:18Z",
    "daily": {
     "2026-12-03": {
-     "views": 106,
-     "likes": 3,
+     "views": 29,
+     "likes": 1,
      "comments": 0
     }
    },
