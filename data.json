@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T14:43:12.881Z",
+ "updatedAt": "2026-12-03T16:21:44.654Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,16 +8,25 @@
  "latest": {
   "subs": 12,
   "views": 7833,
-  "videos": 23
+  "videos": 24
  },
  "videos": [
+  {
+   "id": "gehE-RUaeGQ",
+   "title": "Is Jaanwar Ke Fingerprint INSAAN Jaise! 🐨👆 #shorts",
+   "published": "2026-12-03T16:00:34Z",
+   "thumb": "https://i.ytimg.com/vi/gehE-RUaeGQ/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "x8iOYSrbkcQ",
    "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
    "published": "2026-12-03T07:30:18Z",
    "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
-   "views": 629,
-   "likes": 8,
+   "views": 637,
+   "likes": 9,
    "comments": 0
   },
   {
@@ -25,7 +34,7 @@
    "title": "Tumhare Sir Ke Upar 5 Lakh Kilo Paani! ☁️🐘 #shorts",
    "published": "2026-12-02T16:00:37Z",
    "thumb": "https://i.ytimg.com/vi/yU4GmTrUMak/mqdefault.jpg",
-   "views": 2,
+   "views": 1,
    "likes": 2,
    "comments": 0
   },
@@ -35,7 +44,7 @@
    "published": "2026-12-02T03:30:25Z",
    "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
    "views": 503,
-   "likes": 10,
+   "likes": 11,
    "comments": 0
   },
   {
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/GWtJiDtE1oc/mqdefault.jpg",
    "views": 569,
    "likes": 10,
-   "comments": 0
-  },
-  {
-   "id": "c54Hl5Kv5Z4",
-   "title": "Pehla Computer Bug Ek Asli Keeda Tha! 🐛💻 #shorts",
-   "published": "2026-11-25T13:45:02Z",
-   "thumb": "https://i.ytimg.com/vi/c54Hl5Kv5Z4/mqdefault.jpg",
-   "views": 444,
-   "likes": 7,
    "comments": 0
   }
  ],
@@ -224,7 +224,7 @@
   "2026-12-03": {
    "subs": 12,
    "views": 7833,
-   "videos": 23
+   "videos": 24
   }
  },
  "videoHistory": {
@@ -1294,7 +1294,7 @@
     },
     "2026-12-03": {
      "views": 503,
-     "likes": 10,
+     "likes": 11,
      "comments": 0
     }
    },
@@ -1311,12 +1311,12 @@
      "comments": 0
     },
     "2026-12-03": {
-     "views": 2,
+     "views": 1,
      "likes": 2,
      "comments": 0
     }
    },
-   "first24": null,
+   "first24": 1,
    "first24Missed": false
   },
   "x8iOYSrbkcQ": {
@@ -1324,8 +1324,21 @@
    "published": "2026-12-03T07:30:18Z",
    "daily": {
     "2026-12-03": {
-     "views": 629,
-     "likes": 8,
+     "views": 637,
+     "likes": 9,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "gehE-RUaeGQ": {
+   "title": "Is Jaanwar Ke Fingerprint INSAAN Jaise! 🐨👆 #shorts",
+   "published": "2026-12-03T16:00:34Z",
+   "daily": {
+    "2026-12-03": {
+     "views": 0,
+     "likes": 0,
      "comments": 0
     }
    },
