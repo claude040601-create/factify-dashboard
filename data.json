@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T03:09:36.424Z",
+ "updatedAt": "2026-12-04T03:51:38.860Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 12,
   "views": 8198,
-  "videos": 24
+  "videos": 25
  },
  "videos": [
+  {
+   "id": "a4osbsEacFQ",
+   "title": "Baadal Garajte Kyun Hain? Asli Wajah BIJLI! ⚡☀️ #shorts",
+   "published": "2026-12-04T03:30:35Z",
+   "thumb": "https://i.ytimg.com/vi/a4osbsEacFQ/mqdefault.jpg",
+   "views": 74,
+   "likes": 1,
+   "comments": 0
+  },
   {
    "id": "gehE-RUaeGQ",
    "title": "Is Jaanwar Ke Fingerprint INSAAN Jaise! 🐨👆 #shorts",
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/oBRaNRECYDw/mqdefault.jpg",
    "views": 1286,
    "likes": 18,
-   "comments": 0
-  },
-  {
-   "id": "GWtJiDtE1oc",
-   "title": "Pet Khud Ko Kyun Nahi Pachata? 🧪🛡️ #shorts",
-   "published": "2026-11-26T13:45:30Z",
-   "thumb": "https://i.ytimg.com/vi/GWtJiDtE1oc/mqdefault.jpg",
-   "views": 570,
-   "likes": 10,
    "comments": 0
   }
  ],
@@ -229,7 +229,7 @@
   "2026-12-04": {
    "subs": 12,
    "views": 8198,
-   "videos": 24
+   "videos": 25
   }
  },
  "videoHistory": {
@@ -1404,6 +1404,19 @@
     "2026-12-04": {
      "views": 0,
      "likes": 0,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "a4osbsEacFQ": {
+   "title": "Baadal Garajte Kyun Hain? Asli Wajah BIJLI! ⚡☀️ #shorts",
+   "published": "2026-12-04T03:30:35Z",
+   "daily": {
+    "2026-12-04": {
+     "views": 74,
+     "likes": 1,
      "comments": 0
     }
    },
