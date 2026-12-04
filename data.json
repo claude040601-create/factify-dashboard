@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T04:01:41.324Z",
+ "updatedAt": "2026-12-04T04:11:43.740Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 12,
-  "views": 8198,
+  "views": 9364,
   "videos": 25
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Baadal Garajte Kyun Hain? Asli Wajah BIJLI! ⚡☀️ #shorts",
    "published": "2026-12-04T03:30:35Z",
    "thumb": "https://i.ytimg.com/vi/a4osbsEacFQ/mqdefault.jpg",
-   "views": 75,
+   "views": 74,
    "likes": 2,
    "comments": 0
   },
@@ -228,7 +228,7 @@
   },
   "2026-12-04": {
    "subs": 12,
-   "views": 8198,
+   "views": 9364,
    "videos": 25
   }
  },
@@ -1415,7 +1415,7 @@
    "published": "2026-12-04T03:30:35Z",
    "daily": {
     "2026-12-04": {
-     "views": 75,
+     "views": 74,
      "likes": 2,
      "comments": 0
     }
