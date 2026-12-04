@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T15:52:32.902Z",
+ "updatedAt": "2026-12-04T16:02:35.196Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 12,
   "views": 9364,
-  "videos": 25
+  "videos": 26
  },
  "videos": [
+  {
+   "id": "CiCBqp2gKR4",
+   "title": "Duniya Ki Pehli Photo Mein POORA DIN Laga! 📷 | दुनिया की पहली फोटो #shorts",
+   "published": "2026-12-04T16:00:29Z",
+   "thumb": "https://i.ytimg.com/vi/CiCBqp2gKR4/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "a4osbsEacFQ",
    "title": "Baadal Garajte Kyun Hain? Asli Wajah BIJLI! ⚡☀️ #shorts",
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/qvsoQToPNaM/mqdefault.jpg",
    "views": 239,
    "likes": 4,
-   "comments": 0
-  },
-  {
-   "id": "oBRaNRECYDw",
-   "title": "Kela Berry Hai, Strawberry Nahi! 🍌🍓 #shorts",
-   "published": "2026-11-27T13:45:38Z",
-   "thumb": "https://i.ytimg.com/vi/oBRaNRECYDw/mqdefault.jpg",
-   "views": 1286,
-   "likes": 18,
    "comments": 0
   }
  ],
@@ -229,7 +229,7 @@
   "2026-12-04": {
    "subs": 12,
    "views": 9364,
-   "videos": 25
+   "videos": 26
   }
  },
  "videoHistory": {
@@ -1407,7 +1407,7 @@
      "comments": 0
     }
    },
-   "first24": null,
+   "first24": 3,
    "first24Missed": false
   },
   "a4osbsEacFQ": {
@@ -1417,6 +1417,19 @@
     "2026-12-04": {
      "views": 190,
      "likes": 1,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "CiCBqp2gKR4": {
+   "title": "Duniya Ki Pehli Photo Mein POORA DIN Laga! 📷 | दुनिया की पहली फोटो #shorts",
+   "published": "2026-12-04T16:00:29Z",
+   "daily": {
+    "2026-12-04": {
+     "views": 0,
+     "likes": 0,
      "comments": 0
     }
    },
