@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T18:24:10.518Z",
+ "updatedAt": "2026-12-04T18:32:43.051Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -25,7 +25,7 @@
    "title": "Baadal Garajte Kyun Hain? Asli Wajah BIJLI! ⚡☀️ #shorts",
    "published": "2026-12-04T03:30:35Z",
    "thumb": "https://i.ytimg.com/vi/a4osbsEacFQ/mqdefault.jpg",
-   "views": 190,
+   "views": 195,
    "likes": 1,
    "comments": 0
   },
@@ -61,7 +61,7 @@
    "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
    "published": "2026-12-02T03:30:25Z",
    "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
-   "views": 611,
+   "views": 609,
    "likes": 11,
    "comments": 0
   },
@@ -227,6 +227,11 @@
    "videos": 24
   },
   "2026-12-04": {
+   "subs": 12,
+   "views": 9551,
+   "videos": 26
+  },
+  "2026-12-05": {
    "subs": 12,
    "views": 9551,
    "videos": 26
@@ -1163,6 +1168,11 @@
      "views": 239,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-05": {
+     "views": 239,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 233,
@@ -1201,6 +1211,11 @@
      "views": 641,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-05": {
+     "views": 641,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 622,
@@ -1231,6 +1246,11 @@
      "comments": 0
     },
     "2026-12-04": {
+     "views": 24,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-05": {
      "views": 24,
      "likes": 2,
      "comments": 0
@@ -1267,6 +1287,11 @@
      "views": 2,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-05": {
+     "views": 2,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 0,
@@ -1292,6 +1317,11 @@
      "comments": 0
     },
     "2026-12-04": {
+     "views": 513,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-05": {
      "views": 513,
      "likes": 10,
      "comments": 0
@@ -1323,6 +1353,11 @@
      "views": 7,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-05": {
+     "views": 7,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 6,
@@ -1344,6 +1379,11 @@
     },
     "2026-12-04": {
      "views": 611,
+     "likes": 11,
+     "comments": 0
+    },
+    "2026-12-05": {
+     "views": 609,
      "likes": 11,
      "comments": 0
     }
@@ -1369,6 +1409,11 @@
      "views": 3,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-05": {
+     "views": 3,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1384,6 +1429,11 @@
      "comments": 0
     },
     "2026-12-04": {
+     "views": 1241,
+     "likes": 9,
+     "comments": 0
+    },
+    "2026-12-05": {
      "views": 1241,
      "likes": 9,
      "comments": 0
@@ -1405,6 +1455,11 @@
      "views": 2,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-05": {
+     "views": 2,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1418,6 +1473,11 @@
      "views": 190,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-05": {
+     "views": 195,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": null,
@@ -1428,6 +1488,11 @@
    "published": "2026-12-04T16:00:29Z",
    "daily": {
     "2026-12-04": {
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    "2026-12-05": {
      "views": 0,
      "likes": 0,
      "comments": 0
