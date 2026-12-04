@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T06:55:57.277Z",
+ "updatedAt": "2026-12-04T07:26:20.763Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 12,
-  "views": 8198,
+  "views": 9364,
   "videos": 25
  },
  "videos": [
@@ -16,8 +16,8 @@
    "title": "Baadal Garajte Kyun Hain? Asli Wajah BIJLI! ⚡☀️ #shorts",
    "published": "2026-12-04T03:30:35Z",
    "thumb": "https://i.ytimg.com/vi/a4osbsEacFQ/mqdefault.jpg",
-   "views": 140,
-   "likes": 1,
+   "views": 75,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -25,7 +25,7 @@
    "title": "Is Jaanwar Ke Fingerprint INSAAN Jaise! 🐨👆 #shorts",
    "published": "2026-12-03T16:00:34Z",
    "thumb": "https://i.ytimg.com/vi/gehE-RUaeGQ/mqdefault.jpg",
-   "views": 1,
+   "views": 0,
    "likes": 0,
    "comments": 0
   },
@@ -106,7 +106,7 @@
    "title": "Cleopatra Hamare Zyada Paas Thi, Pyramid Ke Nahi! 👑🔺 #shorts",
    "published": "2026-11-28T13:45:11Z",
    "thumb": "https://i.ytimg.com/vi/qvsoQToPNaM/mqdefault.jpg",
-   "views": 239,
+   "views": 237,
    "likes": 4,
    "comments": 0
   },
@@ -228,7 +228,7 @@
   },
   "2026-12-04": {
    "subs": 12,
-   "views": 8198,
+   "views": 9364,
    "videos": 25
   }
  },
@@ -1160,7 +1160,7 @@
      "comments": 0
     },
     "2026-12-04": {
-     "views": 239,
+     "views": 237,
      "likes": 4,
      "comments": 0
     }
@@ -1402,7 +1402,7 @@
      "comments": 0
     },
     "2026-12-04": {
-     "views": 1,
+     "views": 0,
      "likes": 0,
      "comments": 0
     }
@@ -1415,8 +1415,8 @@
    "published": "2026-12-04T03:30:35Z",
    "daily": {
     "2026-12-04": {
-     "views": 140,
-     "likes": 1,
+     "views": 75,
+     "likes": 2,
      "comments": 0
     }
    },
