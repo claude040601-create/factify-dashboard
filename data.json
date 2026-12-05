@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T04:42:15.632Z",
+ "updatedAt": "2026-12-05T04:52:57.179Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 12,
-  "views": 9448,
+  "views": 9551,
   "videos": 26
  },
  "videos": [
@@ -43,7 +43,7 @@
    "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
    "published": "2026-12-03T07:30:18Z",
    "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
-   "views": 1246,
+   "views": 1245,
    "likes": 9,
    "comments": 0
   },
@@ -233,7 +233,7 @@
   },
   "2026-12-05": {
    "subs": 12,
-   "views": 9448,
+   "views": 9551,
    "videos": 26
   }
  },
@@ -1434,7 +1434,7 @@
      "comments": 0
     },
     "2026-12-05": {
-     "views": 1246,
+     "views": 1245,
      "likes": 9,
      "comments": 0
     }
