@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:57:19.288Z",
+ "updatedAt": "2026-12-05T16:07:21.339Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 12,
-  "views": 9448,
+  "views": 9491,
   "videos": 27
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Pen Ke Dhakkan Mein Chhed Kyun Hota Hai? 🖊️😳 | पेन के ढक्कन में छेद #shorts",
    "published": "2026-12-05T13:45:03Z",
    "thumb": "https://i.ytimg.com/vi/0nwYfFADEmA/mqdefault.jpg",
-   "views": 177,
+   "views": 230,
    "likes": 2,
    "comments": 0
   },
@@ -233,7 +233,7 @@
   },
   "2026-12-05": {
    "subs": 12,
-   "views": 9448,
+   "views": 9491,
    "videos": 27
   }
  },
@@ -1498,7 +1498,7 @@
      "comments": 1
     }
    },
-   "first24": null,
+   "first24": 4,
    "first24Missed": false
   },
   "0nwYfFADEmA": {
@@ -1506,7 +1506,7 @@
    "published": "2026-12-05T13:45:03Z",
    "daily": {
     "2026-12-05": {
-     "views": 177,
+     "views": 230,
      "likes": 2,
      "comments": 0
     }
