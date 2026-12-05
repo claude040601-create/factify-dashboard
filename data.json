@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T18:28:25.204Z",
+ "updatedAt": "2026-12-05T18:38:27.444Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Pen Ke Dhakkan Mein Chhed Kyun Hota Hai? 🖊️😳 | पेन के ढक्कन में छेद #shorts",
    "published": "2026-12-05T13:45:03Z",
    "thumb": "https://i.ytimg.com/vi/0nwYfFADEmA/mqdefault.jpg",
-   "views": 380,
+   "views": 396,
    "likes": 4,
    "comments": 0
   },
@@ -34,7 +34,7 @@
    "title": "Baadal Garajte Kyun Hain? Asli Wajah BIJLI! ⚡☀️ #shorts",
    "published": "2026-12-04T03:30:35Z",
    "thumb": "https://i.ytimg.com/vi/a4osbsEacFQ/mqdefault.jpg",
-   "views": 208,
+   "views": 215,
    "likes": 2,
    "comments": 0
   },
@@ -232,6 +232,11 @@
    "videos": 26
   },
   "2026-12-05": {
+   "subs": 12,
+   "views": 9491,
+   "videos": 27
+  },
+  "2026-12-06": {
    "subs": 12,
    "views": 9491,
    "videos": 27
@@ -1216,6 +1221,11 @@
      "views": 641,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-06": {
+     "views": 641,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 622,
@@ -1251,6 +1261,11 @@
      "comments": 0
     },
     "2026-12-05": {
+     "views": 24,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-06": {
      "views": 24,
      "likes": 2,
      "comments": 0
@@ -1292,6 +1307,11 @@
      "views": 2,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-06": {
+     "views": 2,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 0,
@@ -1322,6 +1342,11 @@
      "comments": 0
     },
     "2026-12-05": {
+     "views": 518,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-06": {
      "views": 518,
      "likes": 10,
      "comments": 0
@@ -1358,6 +1383,11 @@
      "views": 7,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-06": {
+     "views": 7,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 6,
@@ -1383,6 +1413,11 @@
      "comments": 0
     },
     "2026-12-05": {
+     "views": 609,
+     "likes": 11,
+     "comments": 0
+    },
+    "2026-12-06": {
      "views": 609,
      "likes": 11,
      "comments": 0
@@ -1414,6 +1449,11 @@
      "views": 3,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-06": {
+     "views": 3,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1434,6 +1474,11 @@
      "comments": 0
     },
     "2026-12-05": {
+     "views": 1297,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-06": {
      "views": 1297,
      "likes": 10,
      "comments": 0
@@ -1460,6 +1505,11 @@
      "views": 3,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-06": {
+     "views": 3,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1476,6 +1526,11 @@
     },
     "2026-12-05": {
      "views": 208,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-06": {
+     "views": 215,
      "likes": 2,
      "comments": 0
     }
@@ -1496,6 +1551,11 @@
      "views": 4,
      "likes": 0,
      "comments": 1
+    },
+    "2026-12-06": {
+     "views": 4,
+     "likes": 0,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -1507,6 +1567,11 @@
    "daily": {
     "2026-12-05": {
      "views": 380,
+     "likes": 4,
+     "comments": 0
+    },
+    "2026-12-06": {
+     "views": 396,
      "likes": 4,
      "comments": 0
     }
