@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T13:39:26.752Z",
+ "updatedAt": "2026-12-05T13:49:28.855Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 12,
   "views": 9448,
-  "videos": 26
+  "videos": 27
  },
  "videos": [
+  {
+   "id": "0nwYfFADEmA",
+   "title": "Pen Ke Dhakkan Mein Chhed Kyun Hota Hai? 🖊️😳 | पेन के ढक्कन में छेद #shorts",
+   "published": "2026-12-05T13:45:03Z",
+   "thumb": "https://i.ytimg.com/vi/0nwYfFADEmA/mqdefault.jpg",
+   "views": 21,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "CiCBqp2gKR4",
    "title": "Duniya Ki Pehli Photo Mein POORA DIN Laga! 📷 | दुनिया की पहली फोटो #shorts",
@@ -43,7 +52,7 @@
    "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
    "published": "2026-12-03T07:30:18Z",
    "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
-   "views": 1276,
+   "views": 1269,
    "likes": 10,
    "comments": 0
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/Um34sQSUQi8/mqdefault.jpg",
    "views": 641,
    "likes": 5,
-   "comments": 0
-  },
-  {
-   "id": "qvsoQToPNaM",
-   "title": "Cleopatra Hamare Zyada Paas Thi, Pyramid Ke Nahi! 👑🔺 #shorts",
-   "published": "2026-11-28T13:45:11Z",
-   "thumb": "https://i.ytimg.com/vi/qvsoQToPNaM/mqdefault.jpg",
-   "views": 239,
-   "likes": 4,
    "comments": 0
   }
  ],
@@ -234,7 +234,7 @@
   "2026-12-05": {
    "subs": 12,
    "views": 9448,
-   "videos": 26
+   "videos": 27
   }
  },
  "videoHistory": {
@@ -1434,7 +1434,7 @@
      "comments": 0
     },
     "2026-12-05": {
-     "views": 1276,
+     "views": 1269,
      "likes": 10,
      "comments": 0
     }
@@ -1496,6 +1496,19 @@
      "views": 4,
      "likes": 0,
      "comments": 1
+    }
+   },
+   "first24": null,
+   "first24Missed": false
+  },
+  "0nwYfFADEmA": {
+   "title": "Pen Ke Dhakkan Mein Chhed Kyun Hota Hai? 🖊️😳 | पेन के ढक्कन में छेद #shorts",
+   "published": "2026-12-05T13:45:03Z",
+   "daily": {
+    "2026-12-05": {
+     "views": 21,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": null,
