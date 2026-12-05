@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T06:55:56.975Z",
+ "updatedAt": "2026-12-05T07:05:59.122Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,9 +16,9 @@
    "title": "Duniya Ki Pehli Photo Mein POORA DIN Laga! 📷 | दुनिया की पहली फोटो #shorts",
    "published": "2026-12-04T16:00:29Z",
    "thumb": "https://i.ytimg.com/vi/CiCBqp2gKR4/mqdefault.jpg",
-   "views": 1,
+   "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "a4osbsEacFQ",
@@ -43,7 +43,7 @@
    "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
    "published": "2026-12-03T07:30:18Z",
    "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
-   "views": 1247,
+   "views": 1248,
    "likes": 9,
    "comments": 0
   },
@@ -1434,7 +1434,7 @@
      "comments": 0
     },
     "2026-12-05": {
-     "views": 1247,
+     "views": 1248,
      "likes": 9,
      "comments": 0
     }
@@ -1493,9 +1493,9 @@
      "comments": 0
     },
     "2026-12-05": {
-     "views": 1,
+     "views": 4,
      "likes": 0,
-     "comments": 0
+     "comments": 1
     }
    },
    "first24": null,
