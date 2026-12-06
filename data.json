@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T15:55:50.576Z",
+ "updatedAt": "2026-12-06T16:05:52.736Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 13,
-  "views": 10143,
+  "views": 10659,
   "videos": 28
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Tum Subah Lambe Aur Raat Ko Chhote Hote Ho! 📏😳 | सुबह लंबे रात को छोटे #shorts",
    "published": "2026-12-06T13:45:09Z",
    "thumb": "https://i.ytimg.com/vi/rS8X-elsReg/mqdefault.jpg",
-   "views": 132,
+   "views": 144,
    "likes": 1,
    "comments": 0
   },
@@ -238,7 +238,7 @@
   },
   "2026-12-06": {
    "subs": 13,
-   "views": 10143,
+   "views": 10659,
    "videos": 28
   }
  },
@@ -1584,7 +1584,7 @@
    "published": "2026-12-06T13:45:09Z",
    "daily": {
     "2026-12-06": {
-     "views": 132,
+     "views": 144,
      "likes": 1,
      "comments": 0
     }
