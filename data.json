@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T13:41:50.845Z",
+ "updatedAt": "2026-12-06T13:51:53.086Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 13,
   "views": 10143,
-  "videos": 27
+  "videos": 28
  },
  "videos": [
+  {
+   "id": "rS8X-elsReg",
+   "title": "Tum Subah Lambe Aur Raat Ko Chhote Hote Ho! 📏😳 | सुबह लंबे रात को छोटे #shorts",
+   "published": "2026-12-06T13:45:09Z",
+   "thumb": "https://i.ytimg.com/vi/rS8X-elsReg/mqdefault.jpg",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "0nwYfFADEmA",
    "title": "Pen Ke Dhakkan Mein Chhed Kyun Hota Hai? 🖊️😳 | पेन के ढक्कन में छेद #shorts",
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/CDiOXcfMJoU/mqdefault.jpg",
    "views": 24,
    "likes": 2,
-   "comments": 0
-  },
-  {
-   "id": "Um34sQSUQi8",
-   "title": "Bachche Ki Haddiyan Badon Se Zyada Hoti Hain! 🦴 #shorts",
-   "published": "2026-11-29T13:45:25Z",
-   "thumb": "https://i.ytimg.com/vi/Um34sQSUQi8/mqdefault.jpg",
-   "views": 641,
-   "likes": 5,
    "comments": 0
   }
  ],
@@ -239,7 +239,7 @@
   "2026-12-06": {
    "subs": 13,
    "views": 10143,
-   "videos": 27
+   "videos": 28
   }
  },
  "videoHistory": {
@@ -1573,6 +1573,19 @@
     "2026-12-06": {
      "views": 1123,
      "likes": 4,
+     "comments": 0
+    }
+   },
+   "first24": 1123,
+   "first24Missed": false
+  },
+  "rS8X-elsReg": {
+   "title": "Tum Subah Lambe Aur Raat Ko Chhote Hote Ho! 📏😳 | सुबह लंबे रात को छोटे #shorts",
+   "published": "2026-12-06T13:45:09Z",
+   "daily": {
+    "2026-12-06": {
+     "views": 1,
+     "likes": 0,
      "comments": 0
     }
    },
