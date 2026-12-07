@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T10:30:51.823Z",
+ "updatedAt": "2026-12-07T10:40:54.162Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 13,
-  "views": 10659,
+  "views": 10991,
   "videos": 28
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Tum Subah Lambe Aur Raat Ko Chhote Hote Ho! 📏😳 | सुबह लंबे रात को छोटे #shorts",
    "published": "2026-12-06T13:45:09Z",
    "thumb": "https://i.ytimg.com/vi/rS8X-elsReg/mqdefault.jpg",
-   "views": 353,
+   "views": 336,
    "likes": 3,
    "comments": 0
   },
@@ -25,7 +25,7 @@
    "title": "Pen Ke Dhakkan Mein Chhed Kyun Hota Hai? 🖊️😳 | पेन के ढक्कन में छेद #shorts",
    "published": "2026-12-05T13:45:03Z",
    "thumb": "https://i.ytimg.com/vi/0nwYfFADEmA/mqdefault.jpg",
-   "views": 1198,
+   "views": 1184,
    "likes": 5,
    "comments": 0
   },
@@ -243,7 +243,7 @@
   },
   "2026-12-07": {
    "subs": 13,
-   "views": 10659,
+   "views": 10991,
    "videos": 28
   }
  },
@@ -1631,7 +1631,7 @@
      "comments": 0
     },
     "2026-12-07": {
-     "views": 1198,
+     "views": 1184,
      "likes": 5,
      "comments": 0
     }
@@ -1649,7 +1649,7 @@
      "comments": 0
     },
     "2026-12-07": {
-     "views": 353,
+     "views": 336,
      "likes": 3,
      "comments": 0
     }
