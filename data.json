@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:21:03.203Z",
+ "updatedAt": "2026-12-08T18:31:06.473Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -247,6 +247,11 @@
    "videos": 29
   },
   "2026-12-08": {
+   "subs": 14,
+   "views": 11650,
+   "videos": 30
+  },
+  "2026-12-09": {
    "subs": 14,
    "views": 11650,
    "videos": 30
@@ -1385,6 +1390,11 @@
      "views": 519,
      "likes": 10,
      "comments": 0
+    },
+    "2026-12-09": {
+     "views": 519,
+     "likes": 10,
+     "comments": 0
     }
    },
    "first24": 439,
@@ -1433,6 +1443,11 @@
      "views": 8,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-09": {
+     "views": 8,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 6,
@@ -1473,6 +1488,11 @@
      "comments": 0
     },
     "2026-12-08": {
+     "views": 614,
+     "likes": 11,
+     "comments": 0
+    },
+    "2026-12-09": {
      "views": 614,
      "likes": 11,
      "comments": 0
@@ -1519,6 +1539,11 @@
      "views": 4,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-09": {
+     "views": 4,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1554,6 +1579,11 @@
      "comments": 0
     },
     "2026-12-08": {
+     "views": 1312,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-09": {
      "views": 1312,
      "likes": 10,
      "comments": 0
@@ -1595,6 +1625,11 @@
      "views": 3,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-09": {
+     "views": 3,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1625,6 +1660,11 @@
      "comments": 0
     },
     "2026-12-08": {
+     "views": 220,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-09": {
      "views": 220,
      "likes": 2,
      "comments": 0
@@ -1661,6 +1701,11 @@
      "views": 6,
      "likes": 1,
      "comments": 1
+    },
+    "2026-12-09": {
+     "views": 6,
+     "likes": 1,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -1689,6 +1734,11 @@
      "views": 1201,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-09": {
+     "views": 1201,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 1123,
@@ -1712,6 +1762,11 @@
      "views": 609,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-09": {
+     "views": 609,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 421,
@@ -1730,6 +1785,11 @@
      "views": 481,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-09": {
+     "views": 481,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 451,
@@ -1740,6 +1800,11 @@
    "published": "2026-12-08T13:45:39Z",
    "daily": {
     "2026-12-08": {
+     "views": 383,
+     "likes": 4,
+     "comments": 1
+    },
+    "2026-12-09": {
      "views": 383,
      "likes": 4,
      "comments": 1
