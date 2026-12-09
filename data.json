@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T13:40:03.081Z",
+ "updatedAt": "2026-12-09T13:50:05.976Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Tum Abhi Sirf EK Naak Se Saans Le Rahe Ho! 👃😳 | एक नाक से साँस #shorts",
    "published": "2026-12-08T13:45:39Z",
    "thumb": "https://i.ytimg.com/vi/8ml4KxaiLZ8/mqdefault.jpg",
-   "views": 734,
+   "views": 743,
    "likes": 6,
    "comments": 1
   },
@@ -1805,12 +1805,12 @@
      "comments": 1
     },
     "2026-12-09": {
-     "views": 734,
+     "views": 743,
      "likes": 6,
      "comments": 1
     }
    },
-   "first24": null,
+   "first24": 743,
    "first24Missed": false
   }
  }
