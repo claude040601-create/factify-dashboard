@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:20:58.138Z",
+ "updatedAt": "2026-12-09T18:31:01.396Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -34,7 +34,7 @@
    "title": "Tum Subah Lambe Aur Raat Ko Chhote Hote Ho! 📏😳 | सुबह लंबे रात को छोटे #shorts",
    "published": "2026-12-06T13:45:09Z",
    "thumb": "https://i.ytimg.com/vi/rS8X-elsReg/mqdefault.jpg",
-   "views": 628,
+   "views": 624,
    "likes": 4,
    "comments": 0
   },
@@ -252,6 +252,11 @@
    "videos": 30
   },
   "2026-12-09": {
+   "subs": 14,
+   "views": 12533,
+   "videos": 30
+  },
+  "2026-12-10": {
    "subs": 14,
    "views": 12533,
    "videos": 30
@@ -1395,6 +1400,11 @@
      "views": 519,
      "likes": 10,
      "comments": 0
+    },
+    "2026-12-10": {
+     "views": 519,
+     "likes": 10,
+     "comments": 0
     }
    },
    "first24": 439,
@@ -1448,6 +1458,11 @@
      "views": 8,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-10": {
+     "views": 8,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 6,
@@ -1493,6 +1508,11 @@
      "comments": 0
     },
     "2026-12-09": {
+     "views": 615,
+     "likes": 11,
+     "comments": 0
+    },
+    "2026-12-10": {
      "views": 615,
      "likes": 11,
      "comments": 0
@@ -1544,6 +1564,11 @@
      "views": 4,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-10": {
+     "views": 4,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1584,6 +1609,11 @@
      "comments": 0
     },
     "2026-12-09": {
+     "views": 1312,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-10": {
      "views": 1312,
      "likes": 10,
      "comments": 0
@@ -1630,6 +1660,11 @@
      "views": 3,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-10": {
+     "views": 3,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1665,6 +1700,11 @@
      "comments": 0
     },
     "2026-12-09": {
+     "views": 222,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-10": {
      "views": 222,
      "likes": 2,
      "comments": 0
@@ -1706,6 +1746,11 @@
      "views": 6,
      "likes": 1,
      "comments": 1
+    },
+    "2026-12-10": {
+     "views": 6,
+     "likes": 1,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -1739,6 +1784,11 @@
      "views": 1202,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-10": {
+     "views": 1202,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 1123,
@@ -1767,6 +1817,11 @@
      "views": 628,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-10": {
+     "views": 624,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 421,
@@ -1790,6 +1845,11 @@
      "views": 528,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-10": {
+     "views": 528,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 451,
@@ -1805,6 +1865,11 @@
      "comments": 1
     },
     "2026-12-09": {
+     "views": 934,
+     "likes": 7,
+     "comments": 1
+    },
+    "2026-12-10": {
      "views": 934,
      "likes": 7,
      "comments": 1
