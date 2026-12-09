@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:10:53.832Z",
+ "updatedAt": "2026-12-09T18:20:58.138Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 14,
-  "views": 12410,
+  "views": 12533,
   "videos": 30
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Tum Abhi Sirf EK Naak Se Saans Le Rahe Ho! 👃😳 | एक नाक से साँस #shorts",
    "published": "2026-12-08T13:45:39Z",
    "thumb": "https://i.ytimg.com/vi/8ml4KxaiLZ8/mqdefault.jpg",
-   "views": 931,
+   "views": 934,
    "likes": 7,
    "comments": 1
   },
@@ -34,7 +34,7 @@
    "title": "Tum Subah Lambe Aur Raat Ko Chhote Hote Ho! 📏😳 | सुबह लंबे रात को छोटे #shorts",
    "published": "2026-12-06T13:45:09Z",
    "thumb": "https://i.ytimg.com/vi/rS8X-elsReg/mqdefault.jpg",
-   "views": 627,
+   "views": 628,
    "likes": 4,
    "comments": 0
   },
@@ -253,7 +253,7 @@
   },
   "2026-12-09": {
    "subs": 14,
-   "views": 12410,
+   "views": 12533,
    "videos": 30
   }
  },
@@ -1764,7 +1764,7 @@
      "comments": 0
     },
     "2026-12-09": {
-     "views": 627,
+     "views": 628,
      "likes": 4,
      "comments": 0
     }
@@ -1805,7 +1805,7 @@
      "comments": 1
     },
     "2026-12-09": {
-     "views": 931,
+     "views": 934,
      "likes": 7,
      "comments": 1
     }
