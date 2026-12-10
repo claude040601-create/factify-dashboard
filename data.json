@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T17:59:55.772Z",
+ "updatedAt": "2026-12-10T18:35:28.418Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Tum Abhi Sirf EK Naak Se Saans Le Rahe Ho! 👃😳 | एक नाक से साँस #shorts",
    "published": "2026-12-08T13:45:39Z",
    "thumb": "https://i.ytimg.com/vi/8ml4KxaiLZ8/mqdefault.jpg",
-   "views": 1134,
+   "views": 1133,
    "likes": 9,
    "comments": 1
   },
@@ -257,6 +257,11 @@
    "videos": 30
   },
   "2026-12-10": {
+   "subs": 15,
+   "views": 12908,
+   "videos": 30
+  },
+  "2026-12-11": {
    "subs": 15,
    "views": 12908,
    "videos": 30
@@ -1405,6 +1410,11 @@
      "views": 519,
      "likes": 10,
      "comments": 0
+    },
+    "2026-12-11": {
+     "views": 519,
+     "likes": 10,
+     "comments": 0
     }
    },
    "first24": 439,
@@ -1463,6 +1473,11 @@
      "views": 8,
      "likes": 1,
      "comments": 0
+    },
+    "2026-12-11": {
+     "views": 8,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 6,
@@ -1513,6 +1528,11 @@
      "comments": 0
     },
     "2026-12-10": {
+     "views": 615,
+     "likes": 11,
+     "comments": 0
+    },
+    "2026-12-11": {
      "views": 615,
      "likes": 11,
      "comments": 0
@@ -1569,6 +1589,11 @@
      "views": 4,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-11": {
+     "views": 4,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1614,6 +1639,11 @@
      "comments": 0
     },
     "2026-12-10": {
+     "views": 1314,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-11": {
      "views": 1314,
      "likes": 10,
      "comments": 0
@@ -1665,6 +1695,11 @@
      "views": 3,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-11": {
+     "views": 3,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1705,6 +1740,11 @@
      "comments": 0
     },
     "2026-12-10": {
+     "views": 222,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-11": {
      "views": 222,
      "likes": 2,
      "comments": 0
@@ -1751,6 +1791,11 @@
      "views": 6,
      "likes": 1,
      "comments": 1
+    },
+    "2026-12-11": {
+     "views": 6,
+     "likes": 1,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -1789,6 +1834,11 @@
      "views": 1202,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-11": {
+     "views": 1202,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 1123,
@@ -1822,6 +1872,11 @@
      "views": 643,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-11": {
+     "views": 643,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 421,
@@ -1850,6 +1905,11 @@
      "views": 528,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-11": {
+     "views": 528,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 451,
@@ -1871,6 +1931,11 @@
     },
     "2026-12-10": {
      "views": 1134,
+     "likes": 9,
+     "comments": 1
+    },
+    "2026-12-11": {
+     "views": 1133,
      "likes": 9,
      "comments": 1
     }
