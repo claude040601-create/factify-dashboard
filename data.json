@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T14:59:27.685Z",
+ "updatedAt": "2026-12-11T15:09:30.264Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 15,
-  "views": 13078,
+  "views": 13084,
   "videos": 30
  },
  "videos": [
@@ -52,7 +52,7 @@
    "title": "Duniya Ki Pehli Photo Mein POORA DIN Laga! 📷 | दुनिया की पहली फोटो #shorts",
    "published": "2026-12-04T16:00:29Z",
    "thumb": "https://i.ytimg.com/vi/CiCBqp2gKR4/mqdefault.jpg",
-   "views": 8,
+   "views": 10,
    "likes": 1,
    "comments": 1
   },
@@ -263,7 +263,7 @@
   },
   "2026-12-11": {
    "subs": 15,
-   "views": 13078,
+   "views": 13084,
    "videos": 30
   }
  },
@@ -1793,7 +1793,7 @@
      "comments": 1
     },
     "2026-12-11": {
-     "views": 8,
+     "views": 10,
      "likes": 1,
      "comments": 1
     }
