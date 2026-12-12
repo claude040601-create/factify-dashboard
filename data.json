@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T14:24:26.338Z",
+ "updatedAt": "2026-12-12T14:34:28.267Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 16,
-  "views": 13098,
+  "views": 13088,
   "videos": 31
  },
  "videos": [
@@ -16,8 +16,8 @@
    "title": "Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain? 🖐️😳 | पानी में उंगलियाँ क्यों सिकुड़ती हैं #shorts",
    "published": "2026-12-12T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/C8UkN6fvNhk/mqdefault.jpg",
-   "views": 72,
-   "likes": 0,
+   "views": 152,
+   "likes": 2,
    "comments": 0
   },
   {
@@ -268,7 +268,7 @@
   },
   "2026-12-12": {
    "subs": 16,
-   "views": 13098,
+   "views": 13088,
    "videos": 31
   }
  },
@@ -2013,8 +2013,8 @@
    "published": "2026-12-12T13:15:38Z",
    "daily": {
     "2026-12-12": {
-     "views": 72,
-     "likes": 0,
+     "views": 152,
+     "likes": 2,
      "comments": 0
     }
    },
