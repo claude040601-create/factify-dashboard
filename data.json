@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T13:09:13.137Z",
+ "updatedAt": "2026-12-12T13:19:15.429Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,15 +8,24 @@
  "latest": {
   "subs": 16,
   "views": 13088,
-  "videos": 30
+  "videos": 31
  },
  "videos": [
+  {
+   "id": "C8UkN6fvNhk",
+   "title": "Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain? 🖐️😳 | पानी में उंगलियाँ क्यों सिकुड़ती हैं #shorts",
+   "published": "2026-12-12T13:15:38Z",
+   "thumb": "https://i.ytimg.com/vi/C8UkN6fvNhk/mqdefault.jpg",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "8ml4KxaiLZ8",
    "title": "Tum Abhi Sirf EK Naak Se Saans Le Rahe Ho! 👃😳 | एक नाक से साँस #shorts",
    "published": "2026-12-08T13:45:39Z",
    "thumb": "https://i.ytimg.com/vi/8ml4KxaiLZ8/mqdefault.jpg",
-   "views": 1143,
+   "views": 1146,
    "likes": 10,
    "comments": 1
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/QuNrrsAd5nw/mqdefault.jpg",
    "views": 8,
    "likes": 1,
-   "comments": 0
-  },
-  {
-   "id": "uUtE6yAkQfE",
-   "title": "Is Ek Number Ko Hata Do… Internet BAND! 0️⃣🇮🇳 #shorts",
-   "published": "2026-12-01T07:30:04Z",
-   "thumb": "https://i.ytimg.com/vi/uUtE6yAkQfE/mqdefault.jpg",
-   "views": 520,
-   "likes": 10,
    "comments": 0
   }
  ],
@@ -269,7 +269,7 @@
   "2026-12-12": {
    "subs": 16,
    "views": 13088,
-   "videos": 30
+   "videos": 31
   }
  },
  "videoHistory": {
@@ -2000,12 +2000,25 @@
      "comments": 1
     },
     "2026-12-12": {
-     "views": 1143,
+     "views": 1146,
      "likes": 10,
      "comments": 1
     }
    },
    "first24": 743,
+   "first24Missed": false
+  },
+  "C8UkN6fvNhk": {
+   "title": "Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain? 🖐️😳 | पानी में उंगलियाँ क्यों सिकुड़ती हैं #shorts",
+   "published": "2026-12-12T13:15:38Z",
+   "daily": {
+    "2026-12-12": {
+     "views": 1,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "first24": null,
    "first24Missed": false
   }
  }
