@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T02:14:27.345Z",
+ "updatedAt": "2026-12-14T16:01:55.921Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,17 +7,26 @@
  },
  "latest": {
   "subs": 17,
-  "views": 14250,
-  "videos": 32
+  "views": 14727,
+  "videos": 33
  },
  "videos": [
+  {
+   "id": "frfGB18UyAI",
+   "title": "Brain Freeze Kyun Hota Hai? 🍦🥶 | ब्रेन फ्रीज़ क्यों होता है #shorts",
+   "published": "2026-12-14T13:15:32Z",
+   "thumb": "https://i.ytimg.com/vi/frfGB18UyAI/mqdefault.jpg",
+   "views": 240,
+   "likes": 2,
+   "comments": 0
+  },
   {
    "id": "p8h36JPlNAQ",
    "title": "Doodh Ubal Kar Kyun Girta Hai? 🥛😳 | दूध उबल कर क्यों गिरता है #shorts",
    "published": "2026-12-13T13:15:37Z",
    "thumb": "https://i.ytimg.com/vi/p8h36JPlNAQ/mqdefault.jpg",
-   "views": 479,
-   "likes": 4,
+   "views": 627,
+   "likes": 5,
    "comments": 0
   },
   {
@@ -25,7 +34,7 @@
    "title": "Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain? 🖐️😳 | पानी में उंगलियाँ क्यों सिकुड़ती हैं #shorts",
    "published": "2026-12-12T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/C8UkN6fvNhk/mqdefault.jpg",
-   "views": 1146,
+   "views": 1236,
    "likes": 8,
    "comments": 0
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/yU4GmTrUMak/mqdefault.jpg",
    "views": 5,
    "likes": 2,
-   "comments": 0
-  },
-  {
-   "id": "jrRqu7IpIp4",
-   "title": "Eiffel Tower Garmi Mein Lamba Ho Jaata Hai! 🗼☀️ #shorts",
-   "published": "2026-12-02T03:30:25Z",
-   "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
-   "views": 615,
-   "likes": 11,
    "comments": 0
   }
  ],
@@ -278,8 +278,8 @@
   },
   "2026-12-14": {
    "subs": 17,
-   "views": 14250,
-   "videos": 32
+   "views": 14727,
+   "videos": 33
   }
  },
  "videoHistory": {
@@ -2138,7 +2138,7 @@
      "comments": 0
     },
     "2026-12-14": {
-     "views": 1146,
+     "views": 1236,
      "likes": 8,
      "comments": 0
     }
@@ -2151,8 +2151,21 @@
    "published": "2026-12-13T13:15:37Z",
    "daily": {
     "2026-12-14": {
-     "views": 479,
-     "likes": 4,
+     "views": 627,
+     "likes": 5,
+     "comments": 0
+    }
+   },
+   "first24": 627,
+   "first24Missed": false
+  },
+  "frfGB18UyAI": {
+   "title": "Brain Freeze Kyun Hota Hai? 🍦🥶 | ब्रेन फ्रीज़ क्यों होता है #shorts",
+   "published": "2026-12-14T13:15:32Z",
+   "daily": {
+    "2026-12-14": {
+     "views": 240,
+     "likes": 2,
      "comments": 0
     }
    },
