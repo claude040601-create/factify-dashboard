@@ -1,22 +1,31 @@
 {
- "updatedAt": "2026-12-13T10:36:45.913Z",
+ "updatedAt": "2026-12-14T01:24:17.639Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
   "avatar": "https://yt3.ggpht.com/p87bDmNZPgXyxG9EsRhJk-DqDShEqPMOZiboIRdpEY2dzvW_ezZ28LfHby8za4EuXYx9NsOwTwo=s240-c-k-c0x00ffffff-no-rj"
  },
  "latest": {
-  "subs": 16,
-  "views": 13805,
-  "videos": 31
+  "subs": 17,
+  "views": 14250,
+  "videos": 32
  },
  "videos": [
+  {
+   "id": "p8h36JPlNAQ",
+   "title": "Doodh Ubal Kar Kyun Girta Hai? 🥛😳 | दूध उबल कर क्यों गिरता है #shorts",
+   "published": "2026-12-13T13:15:37Z",
+   "thumb": "https://i.ytimg.com/vi/p8h36JPlNAQ/mqdefault.jpg",
+   "views": 478,
+   "likes": 4,
+   "comments": 0
+  },
   {
    "id": "C8UkN6fvNhk",
    "title": "Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain? 🖐️😳 | पानी में उंगलियाँ क्यों सिकुड़ती हैं #shorts",
    "published": "2026-12-12T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/C8UkN6fvNhk/mqdefault.jpg",
-   "views": 1145,
+   "views": 1146,
    "likes": 8,
    "comments": 0
   },
@@ -52,7 +61,7 @@
    "title": "Pen Ke Dhakkan Mein Chhed Kyun Hota Hai? 🖊️😳 | पेन के ढक्कन में छेद #shorts",
    "published": "2026-12-05T13:45:03Z",
    "thumb": "https://i.ytimg.com/vi/0nwYfFADEmA/mqdefault.jpg",
-   "views": 1203,
+   "views": 1204,
    "likes": 5,
    "comments": 0
   },
@@ -88,7 +97,7 @@
    "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
    "published": "2026-12-03T07:30:18Z",
    "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
-   "views": 1317,
+   "views": 1318,
    "likes": 10,
    "comments": 0
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/jrRqu7IpIp4/mqdefault.jpg",
    "views": 615,
    "likes": 11,
-   "comments": 0
-  },
-  {
-   "id": "QuNrrsAd5nw",
-   "title": "Shutarmurg Ki Aankh Uske Dimaag Se Badi! 🐦👁️ #shorts",
-   "published": "2026-12-01T16:00:06Z",
-   "thumb": "https://i.ytimg.com/vi/QuNrrsAd5nw/mqdefault.jpg",
-   "views": 8,
-   "likes": 1,
    "comments": 0
   }
  ],
@@ -275,6 +275,11 @@
    "subs": 16,
    "views": 13805,
    "videos": 31
+  },
+  "2026-12-14": {
+   "subs": 17,
+   "views": 14250,
+   "videos": 32
   }
  },
  "videoHistory": {
@@ -1571,6 +1576,11 @@
      "views": 615,
      "likes": 11,
      "comments": 0
+    },
+    "2026-12-14": {
+     "views": 615,
+     "likes": 11,
+     "comments": 0
     }
    },
    "first24": 486,
@@ -1639,6 +1649,11 @@
      "views": 5,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-14": {
+     "views": 5,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1700,6 +1715,11 @@
     },
     "2026-12-13": {
      "views": 1317,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-14": {
+     "views": 1318,
      "likes": 10,
      "comments": 0
     }
@@ -1765,6 +1785,11 @@
      "views": 4,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-14": {
+     "views": 4,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1820,6 +1845,11 @@
      "comments": 0
     },
     "2026-12-13": {
+     "views": 222,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-14": {
      "views": 222,
      "likes": 2,
      "comments": 0
@@ -1881,6 +1911,11 @@
      "views": 10,
      "likes": 1,
      "comments": 1
+    },
+    "2026-12-14": {
+     "views": 10,
+     "likes": 1,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -1934,6 +1969,11 @@
      "views": 1203,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-14": {
+     "views": 1204,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 1123,
@@ -1982,6 +2022,11 @@
      "views": 644,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-14": {
+     "views": 644,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 421,
@@ -2025,6 +2070,11 @@
      "views": 528,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-14": {
+     "views": 528,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 451,
@@ -2063,6 +2113,11 @@
      "views": 1151,
      "likes": 10,
      "comments": 1
+    },
+    "2026-12-14": {
+     "views": 1151,
+     "likes": 10,
+     "comments": 1
     }
    },
    "first24": 743,
@@ -2080,6 +2135,24 @@
     "2026-12-13": {
      "views": 1145,
      "likes": 8,
+     "comments": 0
+    },
+    "2026-12-14": {
+     "views": 1146,
+     "likes": 8,
+     "comments": 0
+    }
+   },
+   "first24": null,
+   "first24Missed": true
+  },
+  "p8h36JPlNAQ": {
+   "title": "Doodh Ubal Kar Kyun Girta Hai? 🥛😳 | दूध उबल कर क्यों गिरता है #shorts",
+   "published": "2026-12-13T13:15:37Z",
+   "daily": {
+    "2026-12-14": {
+     "views": 478,
+     "likes": 4,
      "comments": 0
     }
    },
