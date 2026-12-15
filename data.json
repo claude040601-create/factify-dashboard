@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T16:52:08.637Z",
+ "updatedAt": "2026-12-15T12:36:42.785Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 17,
-  "views": 14727,
+  "views": 15464,
   "videos": 33
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Brain Freeze Kyun Hota Hai? 🍦🥶 | ब्रेन फ्रीज़ क्यों होता है #shorts",
    "published": "2026-12-14T13:15:32Z",
    "thumb": "https://i.ytimg.com/vi/frfGB18UyAI/mqdefault.jpg",
-   "views": 240,
+   "views": 484,
    "likes": 2,
    "comments": 0
   },
@@ -25,7 +25,7 @@
    "title": "Doodh Ubal Kar Kyun Girta Hai? 🥛😳 | दूध उबल कर क्यों गिरता है #shorts",
    "published": "2026-12-13T13:15:37Z",
    "thumb": "https://i.ytimg.com/vi/p8h36JPlNAQ/mqdefault.jpg",
-   "views": 627,
+   "views": 695,
    "likes": 5,
    "comments": 0
   },
@@ -279,6 +279,11 @@
   "2026-12-14": {
    "subs": 17,
    "views": 14727,
+   "videos": 33
+  },
+  "2026-12-15": {
+   "subs": 17,
+   "views": 15464,
    "videos": 33
   }
  },
@@ -1654,6 +1659,11 @@
      "views": 5,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-15": {
+     "views": 5,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1719,6 +1729,11 @@
      "comments": 0
     },
     "2026-12-14": {
+     "views": 1318,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-15": {
      "views": 1318,
      "likes": 10,
      "comments": 0
@@ -1790,6 +1805,11 @@
      "views": 4,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-15": {
+     "views": 4,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1850,6 +1870,11 @@
      "comments": 0
     },
     "2026-12-14": {
+     "views": 222,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-15": {
      "views": 222,
      "likes": 2,
      "comments": 0
@@ -1916,6 +1941,11 @@
      "views": 10,
      "likes": 1,
      "comments": 1
+    },
+    "2026-12-15": {
+     "views": 10,
+     "likes": 1,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -1974,6 +2004,11 @@
      "views": 1204,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-15": {
+     "views": 1204,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 1123,
@@ -2027,6 +2062,11 @@
      "views": 644,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-15": {
+     "views": 644,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 421,
@@ -2075,6 +2115,11 @@
      "views": 528,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-15": {
+     "views": 528,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 451,
@@ -2118,6 +2163,11 @@
      "views": 1151,
      "likes": 10,
      "comments": 1
+    },
+    "2026-12-15": {
+     "views": 1151,
+     "likes": 10,
+     "comments": 1
     }
    },
    "first24": 743,
@@ -2141,6 +2191,11 @@
      "views": 1236,
      "likes": 8,
      "comments": 0
+    },
+    "2026-12-15": {
+     "views": 1236,
+     "likes": 8,
+     "comments": 0
     }
    },
    "first24": null,
@@ -2154,6 +2209,11 @@
      "views": 627,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-15": {
+     "views": 695,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 627,
@@ -2165,6 +2225,11 @@
    "daily": {
     "2026-12-14": {
      "views": 240,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-15": {
+     "views": 484,
      "likes": 2,
      "comments": 0
     }
