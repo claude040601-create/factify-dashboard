@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:01:30.454Z",
+ "updatedAt": "2026-12-17T17:11:32.700Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 17,
-  "views": 15656,
+  "views": 15657,
   "videos": 33
  },
  "videos": [
@@ -293,7 +293,7 @@
   },
   "2026-12-17": {
    "subs": 17,
-   "views": 15656,
+   "views": 15657,
    "videos": 33
   }
  },
