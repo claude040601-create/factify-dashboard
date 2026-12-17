@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:06:25.316Z",
+ "updatedAt": "2026-12-17T16:41:25.739Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 17,
-  "views": 15656,
+  "views": 15657,
   "videos": 33
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Brain Freeze Kyun Hota Hai? 🍦🥶 | ब्रेन फ्रीज़ क्यों होता है #shorts",
    "published": "2026-12-14T13:15:32Z",
    "thumb": "https://i.ytimg.com/vi/frfGB18UyAI/mqdefault.jpg",
-   "views": 607,
+   "views": 609,
    "likes": 2,
    "comments": 0
   },
@@ -293,7 +293,7 @@
   },
   "2026-12-17": {
    "subs": 17,
-   "views": 15656,
+   "views": 15657,
    "videos": 33
   }
  },
@@ -2359,7 +2359,7 @@
      "comments": 0
     },
     "2026-12-17": {
-     "views": 607,
+     "views": 609,
      "likes": 2,
      "comments": 0
     }
