@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T17:31:36.999Z",
+ "updatedAt": "2026-12-17T20:49:43.630Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Brain Freeze Kyun Hota Hai? 🍦🥶 | ब्रेन फ्रीज़ क्यों होता है #shorts",
    "published": "2026-12-14T13:15:32Z",
    "thumb": "https://i.ytimg.com/vi/frfGB18UyAI/mqdefault.jpg",
-   "views": 609,
+   "views": 611,
    "likes": 2,
    "comments": 0
   },
@@ -292,6 +292,11 @@
    "videos": 33
   },
   "2026-12-17": {
+   "subs": 17,
+   "views": 15657,
+   "videos": 33
+  },
+  "2026-12-18": {
    "subs": 17,
    "views": 15657,
    "videos": 33
@@ -1684,6 +1689,11 @@
      "views": 5,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-18": {
+     "views": 5,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1764,6 +1774,11 @@
      "comments": 0
     },
     "2026-12-17": {
+     "views": 1318,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-18": {
      "views": 1318,
      "likes": 10,
      "comments": 0
@@ -1850,6 +1865,11 @@
      "views": 4,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-18": {
+     "views": 4,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1925,6 +1945,11 @@
      "comments": 0
     },
     "2026-12-17": {
+     "views": 222,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-18": {
      "views": 222,
      "likes": 2,
      "comments": 0
@@ -2006,6 +2031,11 @@
      "views": 10,
      "likes": 1,
      "comments": 1
+    },
+    "2026-12-18": {
+     "views": 10,
+     "likes": 1,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -2079,6 +2109,11 @@
      "views": 1204,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-18": {
+     "views": 1204,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 1123,
@@ -2147,6 +2182,11 @@
      "views": 644,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-18": {
+     "views": 644,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 421,
@@ -2210,6 +2250,11 @@
      "views": 528,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-18": {
+     "views": 528,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 451,
@@ -2268,6 +2313,11 @@
      "views": 1151,
      "likes": 10,
      "comments": 1
+    },
+    "2026-12-18": {
+     "views": 1151,
+     "likes": 10,
+     "comments": 1
     }
    },
    "first24": 743,
@@ -2306,6 +2356,11 @@
      "views": 1235,
      "likes": 8,
      "comments": 0
+    },
+    "2026-12-18": {
+     "views": 1235,
+     "likes": 8,
+     "comments": 0
     }
    },
    "first24": null,
@@ -2331,6 +2386,11 @@
      "comments": 0
     },
     "2026-12-17": {
+     "views": 703,
+     "likes": 5,
+     "comments": 0
+    },
+    "2026-12-18": {
      "views": 703,
      "likes": 5,
      "comments": 0
@@ -2360,6 +2420,11 @@
     },
     "2026-12-17": {
      "views": 609,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-18": {
+     "views": 611,
      "likes": 2,
      "comments": 0
     }
