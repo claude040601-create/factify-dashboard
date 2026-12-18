@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T17:21:01.038Z",
+ "updatedAt": "2026-12-18T20:47:03.792Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -34,7 +34,7 @@
    "title": "Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain? 🖐️😳 | पानी में उंगलियाँ क्यों सिकुड़ती हैं #shorts",
    "published": "2026-12-12T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/C8UkN6fvNhk/mqdefault.jpg",
-   "views": 1235,
+   "views": 1236,
    "likes": 8,
    "comments": 0
   },
@@ -297,6 +297,11 @@
    "videos": 33
   },
   "2026-12-18": {
+   "subs": 17,
+   "views": 15661,
+   "videos": 33
+  },
+  "2026-12-19": {
    "subs": 17,
    "views": 15661,
    "videos": 33
@@ -1694,6 +1699,11 @@
      "views": 5,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-19": {
+     "views": 5,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1,
@@ -1779,6 +1789,11 @@
      "comments": 0
     },
     "2026-12-18": {
+     "views": 1318,
+     "likes": 10,
+     "comments": 0
+    },
+    "2026-12-19": {
      "views": 1318,
      "likes": 10,
      "comments": 0
@@ -1870,6 +1885,11 @@
      "views": 4,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-19": {
+     "views": 4,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1950,6 +1970,11 @@
      "comments": 0
     },
     "2026-12-18": {
+     "views": 222,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-19": {
      "views": 222,
      "likes": 2,
      "comments": 0
@@ -2036,6 +2061,11 @@
      "views": 10,
      "likes": 1,
      "comments": 1
+    },
+    "2026-12-19": {
+     "views": 10,
+     "likes": 1,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -2114,6 +2144,11 @@
      "views": 1204,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-19": {
+     "views": 1204,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 1123,
@@ -2187,6 +2222,11 @@
      "views": 644,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-19": {
+     "views": 644,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 421,
@@ -2255,6 +2295,11 @@
      "views": 528,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-19": {
+     "views": 528,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 451,
@@ -2318,6 +2363,11 @@
      "views": 1151,
      "likes": 10,
      "comments": 1
+    },
+    "2026-12-19": {
+     "views": 1151,
+     "likes": 10,
+     "comments": 1
     }
    },
    "first24": 743,
@@ -2361,6 +2411,11 @@
      "views": 1235,
      "likes": 8,
      "comments": 0
+    },
+    "2026-12-19": {
+     "views": 1236,
+     "likes": 8,
+     "comments": 0
     }
    },
    "first24": null,
@@ -2394,6 +2449,11 @@
      "views": 703,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-19": {
+     "views": 703,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 627,
@@ -2424,6 +2484,11 @@
      "comments": 0
     },
     "2026-12-18": {
+     "views": 612,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-19": {
      "views": 612,
      "likes": 2,
      "comments": 0
