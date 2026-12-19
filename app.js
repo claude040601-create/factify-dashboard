@@ -183,14 +183,14 @@ function renderPerf(){
     const f24 = h.first24 != null ? fmt(h.first24) : `<span class="muted">${ageH < 24 ? 'in ' + Math.ceil(24 - ageH) + 'h' : '—'}</span>`;
     return {v, eng, f24, sp: spark(days.map(d => h.daily[d].views))};
   }).sort((a, b) => b.v.views - a.v.views);
-  box.innerHTML = `<table class="perf"><thead><tr><th>Short</th><th>Views</th><th class="hide-m">First 24h</th><th>Engagement</th><th class="hide-m">Trend</th></tr></thead><tbody>` +
+  box.innerHTML = `<div class="perf-wrap"><table class="perf"><thead><tr><th>Short</th><th>Views</th><th class="hide-m">First 24h</th><th>Engagement</th><th class="hide-m">Trend</th></tr></thead><tbody>` +
     rows.map(r => `<tr>
       <td><a class="tt" href="https://youtube.com/watch?v=${r.v.id}" target="_blank" rel="noopener">${r.v.thumb ? `<img src="${r.v.thumb}" alt="">` : '<span class="ph"></span>'}
         <span class="name"><span>${esc(r.v.title.replace(/\s*#shorts\b/i, ''))}</span><small>${dshort(r.v.published)}</small></span></a></td>
       <td>${fmt(r.v.views)}</td><td class="hide-m">${r.f24}</td>
       <td>${r.eng == null ? '—' : `<span class="chip${r.eng < 5 ? ' mid' : ''}">${r.eng.toFixed(1)}%</span>`}</td>
       <td class="hide-m">${r.sp}</td></tr>`).join('') +
-    `</tbody></table><p class="perf-note">Engagement = (likes + comments) ÷ views. Green means above 5%, which is strong for Shorts.</p>`;
+    `</tbody></table></div><p class="perf-note">Engagement = (likes + comments) ÷ views. Green means above 5%, which is strong for Shorts.</p>`;
 }
 
 /* ---------- Best time to post ---------- */
