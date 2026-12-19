@@ -109,6 +109,7 @@ function renderMiles(){
 }
 
 /* ---------- Upload calendar (ticks itself when a post goes live) ---------- */
+let calYM = null;
 function renderCal(){
   const box = $('cal');
   const plan = ((typeof SCHEDULE !== 'undefined' && SCHEDULE) || []).slice().sort((x, y) => (x.date + (x.time || '19:15')).localeCompare(y.date + (y.time || '19:15')));
@@ -130,26 +131,38 @@ function renderCal(){
   let posted = 0, missed = 0, streak = 0, sched = 0, unsched = 0;
   plan.forEach(p => { const k = state(p).k; if (k === 'done') posted++; if (k === 'miss') missed++; if (k === 'sched') sched++; if (k === 'soon') unsched++; });
   for (const ds of Object.keys(byDay).sort().reverse()){ if (ds > today) continue; const k = dayState(byDay[ds]); if (k === 'done') streak++; else if (ds === today) continue; else break; }
-  const first = new Date(plan[0].date + 'T00:00:00Z'), last = new Date(plan[plan.length - 1].date + 'T00:00:00Z');
-  const d = new Date(first); d.setUTCDate(d.getUTCDate() - ((d.getUTCDay() + 6) % 7));
+  /* month view with prev / next buttons */
+  const curYM = today.slice(0, 7), minYM = plan[0].date.slice(0, 7), lastYM = plan[plan.length - 1].date.slice(0, 7);
+  const maxYM = lastYM > curYM ? lastYM : curYM;
+  if (!calYM || calYM < minYM || calYM > maxYM) calYM = curYM < minYM ? minYM : curYM > maxYM ? maxYM : curYM;
+  const shiftYM = (ym, k) => { const [a, b] = ym.split('-').map(Number); return new Date(Date.UTC(a, b - 1 + k, 1)).toISOString().slice(0, 7); };
+  const [yy, mm] = calYM.split('-').map(Number);
+  const dim = new Date(Date.UTC(yy, mm, 0)).getUTCDate(), lead = (new Date(Date.UTC(yy, mm - 1, 1)).getUTCDay() + 6) % 7;
+  const monthName = new Date(Date.UTC(yy, mm - 1, 1)).toLocaleDateString('en-IN', {month: 'long', year: 'numeric', timeZone: 'UTC'});
   const lbl = {done: 'posted', miss: 'missed', today: 'goes live today', late: 'due now', sched: 'scheduled', soon: 'not scheduled yet'};
-  let cells = '';
-  for (let n = 0; d <= last || n % 7; n++, d.setUTCDate(d.getUTCDate() + 1)){
-    const ds = d.toISOString().slice(0, 10), ps = byDay[ds], dn = d.getUTCDate();
-    if (!ps){ cells += '<div class="cal-c off"><span class="cal-o"></span></div>'; continue; }
+  let cells = '<div class="cal-c off"><span class="cal-o"></span></div>'.repeat(lead), mPosted = 0, mPlanned = 0;
+  for (let dn = 1; dn <= dim; dn++){
+    const ds = `${calYM}-${String(dn).padStart(2, '0')}`, ps = byDay[ds], isT = ds === today ? ' is-today' : '';
+    if (!ps){ const tip = dshort(ds + 'T00:00:00') + (isT ? ' · today' : '') + ' · no upload planned'; cells += `<div class="cal-c none${isT}"><span class="cal-o" title="${esc(tip)}" aria-label="${esc(tip)}">${dn}</span></div>`; continue; }
     const k = dayState(ps);
+    mPlanned += ps.length; mPosted += ps.filter(p => state(p).k === 'done').length;
     const tip = dshort(ds + 'T00:00:00') + ' · ' + ps.map(p => `#${p.n} ${p.title || ''} at ${t12(p.time)} (${lbl[state(p).k]})`).join(' · ');
-    const mark = k === 'done' ? '✓' : k === 'miss' ? '✕' : k === 'late' ? '!' : dn;
-    const two = ps.length > 1 ? `<sup style="position:absolute;top:-4px;right:-4px;font:600 9px/14px Inter,sans-serif;min-width:14px;height:14px;border-radius:7px;background:${C.y};color:${C.ink};text-align:center">${ps.length}</sup>` : '';
-    cells += `<div class="cal-c ${k}"><span class="cal-o" style="position:relative" title="${esc(tip)}" aria-label="${esc(tip)}">${mark}${two}</span></div>`;
+    const two = ps.length > 1 ? `<sup class="cal-2">${ps.length}</sup>` : '';
+    cells += `<div class="cal-c ${k}${isT}"><span class="cal-o" title="${esc(tip)}" aria-label="${esc(tip)}">${dn}${two}</span></div>`;
   }
+  const nav = `<div class="cal-nav">
+      <button class="cal-btn" type="button" data-cal="-1" aria-label="Previous month"${calYM <= minYM ? ' disabled' : ''}>‹</button>
+      <div class="cal-m"><b>${monthName}</b><small>${mPlanned ? mPosted + ' of ' + mPlanned + ' posted' : 'Nothing planned yet'}${calYM !== curYM ? ' · <button class="cal-now" type="button" data-cal="0">Back to this month</button>' : ''}</small></div>
+      <button class="cal-btn" type="button" data-cal="1" aria-label="Next month"${calYM >= maxYM ? ' disabled' : ''}>›</button>
+    </div>`;
   $('calSub').textContent = `${posted} posted · ${sched} scheduled${unsched ? ' · ' + unsched + ' to schedule' : ''}${missed ? ' · ' + missed + ' missed' : ''}${streak > 1 ? ' · 🔥 ' + streak + '-day streak' : ''}`;
   const next = plan.find(p => p.date > today || (p.date === today && state(p).k !== 'done'));
   const gapI = plan.findIndex(p => p.date > today && !isSched(p)), gap = gapI >= 0 ? plan[gapI] : null, prev = gapI > 0 ? plan[gapI - 1] : null;
-  box.innerHTML = `<div class="cal-g">${['M','T','W','T','F','S','S'].map(w => `<div class="cal-w">${w}</div>`).join('')}${cells}</div>
+  box.innerHTML = nav + `<div class="cal-g">${['M','T','W','T','F','S','S'].map(w => `<div class="cal-w">${w}</div>`).join('')}${cells}</div>
     <div class="cal-key"><span><i style="background:${C.ink}"></i>Posted</span><span><i style="background:${C.y}"></i>Today</span><span><i style="box-shadow:inset 0 0 0 2px ${C.ink}"></i>Scheduled</span><span><i style="background:${C.soft}"></i>Not scheduled yet</span><span><i style="box-shadow:inset 0 0 0 2px ${C.miss}"></i>Missed</span><span><i style="background:${C.y};border-radius:50%;width:10px;height:10px"></i>2 Shorts that day</span></div>
     ${next ? `<div class="cal-next">Next up: <b>#${next.n} ${esc(next.title)}</b> · ${next.date === today ? 'today' : dshort(next.date + 'T00:00:00')} at ${t12(next.time)} · ${isSched(next) ? '✅ scheduled' : '⚠️ not scheduled yet'}</div>` : ''}
     ${gap ? `<div class="cal-gap">Scheduled up to ${prev ? dshort(prev.date + 'T00:00:00') + ', ' + t12(prev.time) : 'nothing yet'}. Schedule <b>#${gap.n}</b> before ${dshort(gap.date + 'T00:00:00')}, ${t12(gap.time)}.</div>` : ''}`;
+  box.querySelectorAll('[data-cal]').forEach(b => b.onclick = () => { calYM = +b.dataset.cal ? shiftYM(calYM, +b.dataset.cal) : curYM; renderCal(); });
 }
 
 /* ---------- Video performance ---------- */
