@@ -1,4 +1,4 @@
-/* Upload plan from Factify_Hindi_Tracker.xlsx (synced 3 Dec 2026). Time test 30 Nov - 6 Dec: 2 Shorts/day; from 7 Dec: 1 Short/day at 7:15 PM. status: Posted / Scheduled (uploaded + scheduled on YouTube) / Ready / Script */
+/* Upload plan from Factify_Hindi_Tracker.xlsx (synced 19 Dec 2026). From 12 Dec: 1 Short/day at 6:45 PM IST. status: Posted / Scheduled (uploaded + scheduled on YouTube) / Ready / Script */
 const SCHEDULE = [
 {"n":1,"date":"2026-11-14","time":"17:30","title":"Agar Earth 1 Second Ke Liye Ruk Jaaye","status":"Posted"},
 {"n":2,"date":"2026-11-15","time":"17:30","title":"Chai India Mein Kaise Aayi?","status":"Posted"},
@@ -24,10 +24,16 @@ const SCHEDULE = [
 {"n":22,"date":"2026-12-02","time":"21:30","title":"Tumhare Sir Ke Upar 5 Lakh Kilo Paani!","status":"Posted"},
 {"n":23,"date":"2026-12-03","time":"13:00","title":"Chess Mein Pehle QUEEN Thi Hi Nahi!","status":"Posted"},
 {"n":24,"date":"2026-12-03","time":"21:30","title":"Is Jaanwar Ke Fingerprint INSAAN Jaise!","status":"Posted"},
-{"n":25,"date":"2026-12-04","time":"09:00","title":"Baadal Garajte Kyun Hain? Asli Wajah BIJLI!","status":"Scheduled"},
-{"n":26,"date":"2026-12-04","time":"21:30","title":"Duniya Ki Pehli Photo Mein Ghanton Lage!","status":"Script"},
-{"n":27,"date":"2026-12-05","time":"13:00","title":"Pen Ke Dhakkan Mein Chhed Kyun Hota Hai?","status":"Script"},
-{"n":28,"date":"2026-12-05","time":"19:15","title":"Tum Subah Lambe Aur Raat Ko Chhote Hote Ho!","status":"Script"},
-{"n":29,"date":"2026-12-06","time":"13:00","title":"Pyaaz Kaatne Pe Aansu Kyun Aate Hain?","status":"Script"},
-{"n":30,"date":"2026-12-06","time":"19:15","title":"Tum Abhi Sirf EK Naak Se Saans Le Rahe Ho!","status":"Script"}
+{"n":25,"date":"2026-12-04","time":"09:00","title":"Baadal Garajte Kyun Hain? Asli Wajah BIJLI!","status":"Posted"},
+{"n":26,"date":"2026-12-04","time":"21:30","title":"Duniya Ki Pehli Photo Mein POORA DIN Laga!","status":"Posted"},
+{"n":27,"date":"2026-12-05","time":"19:15","title":"Pen Ke Dhakkan Mein Chhed Kyun Hota Hai?","status":"Posted"},
+{"n":28,"date":"2026-12-06","time":"19:15","title":"Tum Subah Lambe Aur Raat Ko Chhote Hote Ho!","status":"Posted"},
+{"n":29,"date":"2026-12-07","time":"19:15","title":"Pyaaz Kaatne Pe Aansu Kyun Aate Hain?","status":"Posted"},
+{"n":30,"date":"2026-12-08","time":"19:15","title":"Tum Abhi Sirf EK Naak Se Saans Le Rahe Ho!","status":"Posted"},
+{"n":31,"date":"2026-12-12","time":"18:45","title":"Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain?","status":"Posted"},
+{"n":32,"date":"2026-12-13","time":"18:45","title":"Doodh Ubal Kar Kyun Girta Hai?","status":"Posted"},
+{"n":33,"date":"2026-12-14","time":"18:45","title":"Brain Freeze Kyun Hota Hai?","status":"Posted"},
+{"n":34,"date":"2026-12-19","time":"18:45","title":"Sote Waqt Girne Wala Jhatka Kyun Aata Hai?","status":"Scheduled"},
+{"n":35,"date":"2026-12-20","time":"18:45","title":"Jamhai Dekhte Hi Kyun Aa Jaati Hai?","status":"Scheduled"},
+{"n":36,"date":"2026-12-21","time":"18:45","title":"Hichki Kyun Aati Hai? Koi Yaad Nahi Kar Raha!","status":"Scheduled"}
 ];
