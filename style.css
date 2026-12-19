@@ -68,6 +68,20 @@ h2{font:15px var(--disp);letter-spacing:.2px}
 .cal-c{display:flex;justify-content:center}
 .cal-o{width:44px;height:44px;max-width:100%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:13px var(--disp);background:var(--soft);color:var(--ink);cursor:default}
 .cal-c.off .cal-o{visibility:hidden}
+.cal-o{position:relative}
+.cal-c.none .cal-o{background:transparent;color:var(--mut);font-family:var(--text);font-size:14px}
+.cal-c.done .cal-o,.cal-c.miss .cal-o{font-size:14px}
+.cal-c.is-today.none .cal-o{box-shadow:inset 0 0 0 2px var(--y);color:var(--ink);font-weight:600}
+.cal-2{position:absolute;top:-4px;right:-4px;min-width:16px;height:16px;padding:0 3px;border-radius:8px;background:var(--y);color:var(--ink);font:600 10px/16px var(--text);text-align:center}
+.cal-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.cal-m{text-align:center;line-height:1.3}
+.cal-m b{display:block;font:16px var(--disp);color:var(--ink)}
+.cal-m small{font-size:12px;color:var(--mut)}
+.cal-btn{flex:none;width:36px;height:36px;border-radius:50%;border:0;background:var(--soft);color:var(--ink);font:20px/1 var(--text);cursor:pointer;transition:background .15s,color .15s}
+.cal-btn:hover:not(:disabled){background:var(--ink);color:var(--surf)}
+.cal-btn:disabled{opacity:.35;cursor:default}
+.cal-btn:focus-visible,.cal-now:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.cal-now{border:0;background:none;padding:0;font:inherit;color:var(--ink);text-decoration:underline;cursor:pointer}
 .cal-c.done .cal-o{background:var(--ink);color:var(--surf);font-family:var(--text);font-size:15px}
 .cal-c.miss .cal-o{background:transparent;box-shadow:inset 0 0 0 2px var(--miss);color:var(--miss);font-family:var(--text);font-size:15px}
 .cal-c.sched .cal-o{background:transparent;box-shadow:inset 0 0 0 2px var(--ink)}
