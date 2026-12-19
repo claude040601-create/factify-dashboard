@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T18:27:52.058Z",
+ "updatedAt": "2026-12-19T18:37:53.915Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Sote Waqt Girne Wala Jhatka Kyun Aata Hai? 😴⚡ | सोते वक्त झटका क्यों लगता है #shorts",
    "published": "2026-12-19T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/gRW73Ob9HnY/mqdefault.jpg",
-   "views": 184,
+   "views": 406,
    "likes": 3,
    "comments": 0
   },
@@ -302,6 +302,11 @@
    "videos": 33
   },
   "2026-12-19": {
+   "subs": 17,
+   "views": 15663,
+   "videos": 34
+  },
+  "2026-12-20": {
    "subs": 17,
    "views": 15663,
    "videos": 34
@@ -1797,6 +1802,11 @@
      "views": 1318,
      "likes": 10,
      "comments": 0
+    },
+    "2026-12-20": {
+     "views": 1318,
+     "likes": 10,
+     "comments": 0
     }
    },
    "first24": 1377,
@@ -1890,6 +1900,11 @@
      "views": 4,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-20": {
+     "views": 4,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1975,6 +1990,11 @@
      "comments": 0
     },
     "2026-12-19": {
+     "views": 222,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-20": {
      "views": 222,
      "likes": 2,
      "comments": 0
@@ -2066,6 +2086,11 @@
      "views": 10,
      "likes": 1,
      "comments": 1
+    },
+    "2026-12-20": {
+     "views": 10,
+     "likes": 1,
+     "comments": 1
     }
    },
    "first24": 4,
@@ -2149,6 +2174,11 @@
      "views": 1204,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-20": {
+     "views": 1204,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 1123,
@@ -2227,6 +2257,11 @@
      "views": 644,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-20": {
+     "views": 644,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 421,
@@ -2300,6 +2335,11 @@
      "views": 528,
      "likes": 5,
      "comments": 0
+    },
+    "2026-12-20": {
+     "views": 528,
+     "likes": 5,
+     "comments": 0
     }
    },
    "first24": 451,
@@ -2368,6 +2408,11 @@
      "views": 1151,
      "likes": 10,
      "comments": 1
+    },
+    "2026-12-20": {
+     "views": 1151,
+     "likes": 10,
+     "comments": 1
     }
    },
    "first24": 743,
@@ -2416,6 +2461,11 @@
      "views": 1236,
      "likes": 8,
      "comments": 0
+    },
+    "2026-12-20": {
+     "views": 1236,
+     "likes": 8,
+     "comments": 0
     }
    },
    "first24": null,
@@ -2451,6 +2501,11 @@
      "comments": 0
     },
     "2026-12-19": {
+     "views": 703,
+     "likes": 5,
+     "comments": 0
+    },
+    "2026-12-20": {
      "views": 703,
      "likes": 5,
      "comments": 0
@@ -2492,6 +2547,11 @@
      "views": 612,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-20": {
+     "views": 612,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 484,
@@ -2503,6 +2563,11 @@
    "daily": {
     "2026-12-19": {
      "views": 184,
+     "likes": 3,
+     "comments": 0
+    },
+    "2026-12-20": {
+     "views": 406,
      "likes": 3,
      "comments": 0
     }
