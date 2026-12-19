@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:48:40.673Z",
+ "updatedAt": "2026-12-19T13:57:01.090Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 17,
   "views": 15663,
-  "videos": 33
+  "videos": 34
  },
  "videos": [
+  {
+   "id": "gRW73Ob9HnY",
+   "title": "Sote Waqt Girne Wala Jhatka Kyun Aata Hai? 😴⚡ | सोते वक्त झटका क्यों लगता है #shorts",
+   "published": "2026-12-19T13:15:38Z",
+   "thumb": "https://i.ytimg.com/vi/gRW73Ob9HnY/mqdefault.jpg",
+   "views": 105,
+   "likes": 2,
+   "comments": 0
+  },
   {
    "id": "frfGB18UyAI",
    "title": "Brain Freeze Kyun Hota Hai? 🍦🥶 | ब्रेन फ्रीज़ क्यों होता है #shorts",
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
    "views": 1318,
    "likes": 10,
-   "comments": 0
-  },
-  {
-   "id": "yU4GmTrUMak",
-   "title": "Tumhare Sir Ke Upar 5 Lakh Kilo Paani! ☁️🐘 #shorts",
-   "published": "2026-12-02T16:00:37Z",
-   "thumb": "https://i.ytimg.com/vi/yU4GmTrUMak/mqdefault.jpg",
-   "views": 5,
-   "likes": 2,
    "comments": 0
   }
  ],
@@ -304,7 +304,7 @@
   "2026-12-19": {
    "subs": 17,
    "views": 15663,
-   "videos": 33
+   "videos": 34
   }
  },
  "videoHistory": {
@@ -2495,6 +2495,19 @@
     }
    },
    "first24": 484,
+   "first24Missed": false
+  },
+  "gRW73Ob9HnY": {
+   "title": "Sote Waqt Girne Wala Jhatka Kyun Aata Hai? 😴⚡ | सोते वक्त झटका क्यों लगता है #shorts",
+   "published": "2026-12-19T13:15:38Z",
+   "daily": {
+    "2026-12-19": {
+     "views": 105,
+     "likes": 2,
+     "comments": 0
+    }
+   },
+   "first24": null,
    "first24Missed": false
   }
  }
