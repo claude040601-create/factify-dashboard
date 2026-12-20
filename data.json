@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T18:24:22.788Z",
+ "updatedAt": "2026-12-20T18:34:24.666Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Jamhai Dekhte Hi Kyun Aa Jaati Hai? 🥱😳 | जम्हाई क्यों फैलती है #shorts",
    "published": "2026-12-20T13:15:12Z",
    "thumb": "https://i.ytimg.com/vi/ulvEVxsew9U/mqdefault.jpg",
-   "views": 343,
+   "views": 359,
    "likes": 3,
    "comments": 1
   },
@@ -307,6 +307,11 @@
    "videos": 34
   },
   "2026-12-20": {
+   "subs": 17,
+   "views": 16269,
+   "videos": 35
+  },
+  "2026-12-21": {
    "subs": 17,
    "views": 16269,
    "videos": 35
@@ -1905,6 +1910,11 @@
      "views": 4,
      "likes": 0,
      "comments": 0
+    },
+    "2026-12-21": {
+     "views": 4,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": 3,
@@ -1995,6 +2005,11 @@
      "comments": 0
     },
     "2026-12-20": {
+     "views": 223,
+     "likes": 2,
+     "comments": 1
+    },
+    "2026-12-21": {
      "views": 223,
      "likes": 2,
      "comments": 1
@@ -2091,6 +2106,11 @@
      "views": 11,
      "likes": 1,
      "comments": 2
+    },
+    "2026-12-21": {
+     "views": 11,
+     "likes": 1,
+     "comments": 2
     }
    },
    "first24": 4,
@@ -2179,6 +2199,11 @@
      "views": 1205,
      "likes": 5,
      "comments": 1
+    },
+    "2026-12-21": {
+     "views": 1205,
+     "likes": 5,
+     "comments": 1
     }
    },
    "first24": 1123,
@@ -2262,6 +2287,11 @@
      "views": 644,
      "likes": 4,
      "comments": 1
+    },
+    "2026-12-21": {
+     "views": 644,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 421,
@@ -2340,6 +2370,11 @@
      "views": 530,
      "likes": 5,
      "comments": 1
+    },
+    "2026-12-21": {
+     "views": 530,
+     "likes": 5,
+     "comments": 1
     }
    },
    "first24": 451,
@@ -2413,6 +2448,11 @@
      "views": 1153,
      "likes": 10,
      "comments": 2
+    },
+    "2026-12-21": {
+     "views": 1153,
+     "likes": 10,
+     "comments": 2
     }
    },
    "first24": 743,
@@ -2466,6 +2506,11 @@
      "views": 1237,
      "likes": 8,
      "comments": 1
+    },
+    "2026-12-21": {
+     "views": 1237,
+     "likes": 8,
+     "comments": 1
     }
    },
    "first24": null,
@@ -2506,6 +2551,11 @@
      "comments": 0
     },
     "2026-12-20": {
+     "views": 706,
+     "likes": 4,
+     "comments": 1
+    },
+    "2026-12-21": {
      "views": 706,
      "likes": 4,
      "comments": 1
@@ -2552,6 +2602,11 @@
      "views": 614,
      "likes": 2,
      "comments": 1
+    },
+    "2026-12-21": {
+     "views": 614,
+     "likes": 2,
+     "comments": 1
     }
    },
    "first24": 484,
@@ -2570,6 +2625,11 @@
      "views": 607,
      "likes": 6,
      "comments": 1
+    },
+    "2026-12-21": {
+     "views": 607,
+     "likes": 6,
+     "comments": 1
     }
    },
    "first24": 593,
@@ -2581,6 +2641,11 @@
    "daily": {
     "2026-12-20": {
      "views": 343,
+     "likes": 3,
+     "comments": 1
+    },
+    "2026-12-21": {
+     "views": 359,
      "likes": 3,
      "comments": 1
     }
