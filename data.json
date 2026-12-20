@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T13:13:04.886Z",
+ "updatedAt": "2026-12-20T13:23:06.816Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 17,
   "views": 16236,
-  "videos": 34
+  "videos": 35
  },
  "videos": [
+  {
+   "id": "ulvEVxsew9U",
+   "title": "Jamhai Dekhte Hi Kyun Aa Jaati Hai? 🥱😳 | जम्हाई क्यों फैलती है #shorts",
+   "published": "2026-12-20T13:15:12Z",
+   "thumb": "https://i.ytimg.com/vi/ulvEVxsew9U/mqdefault.jpg",
+   "views": 61,
+   "likes": 1,
+   "comments": 0
+  },
   {
    "id": "gRW73Ob9HnY",
    "title": "Sote Waqt Girne Wala Jhatka Kyun Aata Hai? 😴⚡ | सोते वक्त झटका क्यों लगता है #shorts",
@@ -34,7 +43,7 @@
    "title": "Doodh Ubal Kar Kyun Girta Hai? 🥛😳 | दूध उबल कर क्यों गिरता है #shorts",
    "published": "2026-12-13T13:15:37Z",
    "thumb": "https://i.ytimg.com/vi/p8h36JPlNAQ/mqdefault.jpg",
-   "views": 704,
+   "views": 706,
    "likes": 4,
    "comments": 1
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/gehE-RUaeGQ/mqdefault.jpg",
    "views": 4,
    "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "x8iOYSrbkcQ",
-   "title": "Chess Mein Pehle QUEEN Thi Hi Nahi! ♟️👑 #shorts",
-   "published": "2026-12-03T07:30:18Z",
-   "thumb": "https://i.ytimg.com/vi/x8iOYSrbkcQ/mqdefault.jpg",
-   "views": 1318,
-   "likes": 10,
    "comments": 0
   }
  ],
@@ -309,7 +309,7 @@
   "2026-12-20": {
    "subs": 17,
    "views": 16236,
-   "videos": 34
+   "videos": 35
   }
  },
  "videoHistory": {
@@ -2506,7 +2506,7 @@
      "comments": 0
     },
     "2026-12-20": {
-     "views": 704,
+     "views": 706,
      "likes": 4,
      "comments": 1
     }
@@ -2570,6 +2570,19 @@
      "views": 593,
      "likes": 5,
      "comments": 1
+    }
+   },
+   "first24": 593,
+   "first24Missed": false
+  },
+  "ulvEVxsew9U": {
+   "title": "Jamhai Dekhte Hi Kyun Aa Jaati Hai? 🥱😳 | जम्हाई क्यों फैलती है #shorts",
+   "published": "2026-12-20T13:15:12Z",
+   "daily": {
+    "2026-12-20": {
+     "views": 61,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": null,
