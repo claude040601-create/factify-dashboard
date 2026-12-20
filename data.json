@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T06:21:23.474Z",
+ "updatedAt": "2026-12-20T06:31:25.611Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -35,7 +35,7 @@
    "published": "2026-12-13T13:15:37Z",
    "thumb": "https://i.ytimg.com/vi/p8h36JPlNAQ/mqdefault.jpg",
    "views": 703,
-   "likes": 5,
+   "likes": 4,
    "comments": 0
   },
   {
@@ -2507,7 +2507,7 @@
     },
     "2026-12-20": {
      "views": 703,
-     "likes": 5,
+     "likes": 4,
      "comments": 0
     }
    },
