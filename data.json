@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:03:39.466Z",
+ "updatedAt": "2026-12-20T16:13:41.340Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 17,
-  "views": 16269,
+  "views": 16236,
   "videos": 35
  },
  "videos": [
@@ -25,7 +25,7 @@
    "title": "Sote Waqt Girne Wala Jhatka Kyun Aata Hai? 😴⚡ | सोते वक्त झटका क्यों लगता है #shorts",
    "published": "2026-12-19T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/gRW73Ob9HnY/mqdefault.jpg",
-   "views": 599,
+   "views": 592,
    "likes": 5,
    "comments": 1
   },
@@ -308,7 +308,7 @@
   },
   "2026-12-20": {
    "subs": 17,
-   "views": 16269,
+   "views": 16236,
    "videos": 35
   }
  },
@@ -2567,7 +2567,7 @@
      "comments": 0
     },
     "2026-12-20": {
-     "views": 599,
+     "views": 592,
      "likes": 5,
      "comments": 1
     }
