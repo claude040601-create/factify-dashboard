@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T14:13:17.353Z",
+ "updatedAt": "2026-12-20T14:23:19.477Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,16 +16,16 @@
    "title": "Jamhai Dekhte Hi Kyun Aa Jaati Hai? 🥱😳 | जम्हाई क्यों फैलती है #shorts",
    "published": "2026-12-20T13:15:12Z",
    "thumb": "https://i.ytimg.com/vi/ulvEVxsew9U/mqdefault.jpg",
-   "views": 89,
+   "views": 131,
    "likes": 1,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "gRW73Ob9HnY",
    "title": "Sote Waqt Girne Wala Jhatka Kyun Aata Hai? 😴⚡ | सोते वक्त झटका क्यों लगता है #shorts",
    "published": "2026-12-19T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/gRW73Ob9HnY/mqdefault.jpg",
-   "views": 593,
+   "views": 598,
    "likes": 5,
    "comments": 1
   },
@@ -2567,7 +2567,7 @@
      "comments": 0
     },
     "2026-12-20": {
-     "views": 593,
+     "views": 598,
      "likes": 5,
      "comments": 1
     }
@@ -2580,9 +2580,9 @@
    "published": "2026-12-20T13:15:12Z",
    "daily": {
     "2026-12-20": {
-     "views": 89,
+     "views": 131,
      "likes": 1,
-     "comments": 0
+     "comments": 1
     }
    },
    "first24": null,
