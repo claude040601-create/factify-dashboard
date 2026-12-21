@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:10:05.374Z",
+ "updatedAt": "2026-12-21T15:20:07.496Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Hichki Kyun Aati Hai? Koi Yaad Nahi Kar Raha! 😮‍💨 | हिचकी क्यों आती है #shorts",
    "published": "2026-12-21T13:15:06Z",
    "thumb": "https://i.ytimg.com/vi/JbUkzIK6UQw/mqdefault.jpg",
-   "views": 0,
+   "views": 178,
    "likes": 0,
    "comments": 0
   },
@@ -70,7 +70,7 @@
    "title": "Tum Abhi Sirf EK Naak Se Saans Le Rahe Ho! 👃😳 | एक नाक से साँस #shorts",
    "published": "2026-12-08T13:45:39Z",
    "thumb": "https://i.ytimg.com/vi/8ml4KxaiLZ8/mqdefault.jpg",
-   "views": 1155,
+   "views": 1154,
    "likes": 10,
    "comments": 2
   },
@@ -2450,7 +2450,7 @@
      "comments": 2
     },
     "2026-12-21": {
-     "views": 1155,
+     "views": 1154,
      "likes": 10,
      "comments": 2
     }
@@ -2658,7 +2658,7 @@
    "published": "2026-12-21T13:15:06Z",
    "daily": {
     "2026-12-21": {
-     "views": 0,
+     "views": 178,
      "likes": 0,
      "comments": 0
     }
