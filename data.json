@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T14:09:37.873Z",
+ "updatedAt": "2026-12-21T14:09:52.283Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Hichki Kyun Aati Hai? Koi Yaad Nahi Kar Raha! 😮‍💨 | हिचकी क्यों आती है #shorts",
    "published": "2026-12-21T13:15:06Z",
    "thumb": "https://i.ytimg.com/vi/JbUkzIK6UQw/mqdefault.jpg",
-   "views": 53,
+   "views": 0,
    "likes": 0,
    "comments": 0
   },
@@ -34,7 +34,7 @@
    "title": "Sote Waqt Girne Wala Jhatka Kyun Aata Hai? 😴⚡ | सोते वक्त झटका क्यों लगता है #shorts",
    "published": "2026-12-19T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/gRW73Ob9HnY/mqdefault.jpg",
-   "views": 657,
+   "views": 659,
    "likes": 6,
    "comments": 1
   },
@@ -70,7 +70,7 @@
    "title": "Tum Abhi Sirf EK Naak Se Saans Le Rahe Ho! 👃😳 | एक नाक से साँस #shorts",
    "published": "2026-12-08T13:45:39Z",
    "thumb": "https://i.ytimg.com/vi/8ml4KxaiLZ8/mqdefault.jpg",
-   "views": 1154,
+   "views": 1155,
    "likes": 10,
    "comments": 2
   },
@@ -2450,7 +2450,7 @@
      "comments": 2
     },
     "2026-12-21": {
-     "views": 1154,
+     "views": 1155,
      "likes": 10,
      "comments": 2
     }
@@ -2627,7 +2627,7 @@
      "comments": 1
     },
     "2026-12-21": {
-     "views": 657,
+     "views": 659,
      "likes": 6,
      "comments": 1
     }
@@ -2658,7 +2658,7 @@
    "published": "2026-12-21T13:15:06Z",
    "daily": {
     "2026-12-21": {
-     "views": 53,
+     "views": 0,
      "likes": 0,
      "comments": 0
     }
