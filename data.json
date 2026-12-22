@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T17:48:13.640Z",
+ "updatedAt": "2026-12-22T17:58:16.103Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,8 +7,8 @@
  },
  "latest": {
   "subs": 17,
-  "views": 17624,
-  "videos": 36
+  "views": 18080,
+  "videos": 37
  },
  "videos": [
   {
@@ -25,7 +25,7 @@
    "title": "Hichki Kyun Aati Hai? Koi Yaad Nahi Kar Raha! 😮‍💨 | हिचकी क्यों आती है #shorts",
    "published": "2026-12-21T13:15:06Z",
    "thumb": "https://i.ytimg.com/vi/JbUkzIK6UQw/mqdefault.jpg",
-   "views": 1121,
+   "views": 1120,
    "likes": 4,
    "comments": 0
   },
@@ -318,8 +318,8 @@
   },
   "2026-12-22": {
    "subs": 17,
-   "views": 17624,
-   "videos": 36
+   "views": 18080,
+   "videos": 37
   }
  },
  "videoHistory": {
@@ -2723,7 +2723,7 @@
      "comments": 0
     },
     "2026-12-22": {
-     "views": 1121,
+     "views": 1120,
      "likes": 4,
      "comments": 0
     }
