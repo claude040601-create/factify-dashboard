@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T16:47:40.883Z",
+ "updatedAt": "2026-12-22T16:57:42.880Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 17,
-  "views": 18080,
+  "views": 17624,
   "videos": 37
  },
  "videos": [
@@ -17,7 +17,7 @@
    "published": "2026-12-22T13:15:02Z",
    "thumb": "https://i.ytimg.com/vi/-wiukhZDXxk/mqdefault.jpg",
    "views": 319,
-   "likes": 4,
+   "likes": 3,
    "comments": 0
   },
   {
@@ -318,7 +318,7 @@
   },
   "2026-12-22": {
    "subs": 17,
-   "views": 18080,
+   "views": 17624,
    "videos": 37
   }
  },
@@ -2737,7 +2737,7 @@
    "daily": {
     "2026-12-22": {
      "views": 319,
-     "likes": 4,
+     "likes": 3,
      "comments": 0
     }
    },
