@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-22T18:18:21.477Z",
+ "updatedAt": "2026-12-22T18:28:24.515Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
   "avatar": "https://yt3.ggpht.com/p87bDmNZPgXyxG9EsRhJk-DqDShEqPMOZiboIRdpEY2dzvW_ezZ28LfHby8za4EuXYx9NsOwTwo=s240-c-k-c0x00ffffff-no-rj"
  },
  "latest": {
-  "subs": 17,
+  "subs": 18,
   "views": 18080,
   "videos": 37
  },
@@ -16,9 +16,9 @@
    "title": "Ungli Chatkane Se Gathiya Hota Hai? 🤞😳 | उंगली चटकाने की आवाज़ क्यों आती है #shorts",
    "published": "2026-12-22T13:15:02Z",
    "thumb": "https://i.ytimg.com/vi/-wiukhZDXxk/mqdefault.jpg",
-   "views": 441,
-   "likes": 4,
-   "comments": 0
+   "views": 504,
+   "likes": 5,
+   "comments": 1
   },
   {
    "id": "JbUkzIK6UQw",
@@ -317,7 +317,7 @@
    "videos": 36
   },
   "2026-12-22": {
-   "subs": 17,
+   "subs": 18,
    "views": 18080,
    "videos": 37
   }
@@ -2736,9 +2736,9 @@
    "published": "2026-12-22T13:15:02Z",
    "daily": {
     "2026-12-22": {
-     "views": 441,
-     "likes": 4,
-     "comments": 0
+     "views": 504,
+     "likes": 5,
+     "comments": 1
     }
    },
    "first24": null,
