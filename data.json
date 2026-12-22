@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:28:24.515Z",
+ "updatedAt": "2026-12-22T18:38:27.114Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Ungli Chatkane Se Gathiya Hota Hai? 🤞😳 | उंगली चटकाने की आवाज़ क्यों आती है #shorts",
    "published": "2026-12-22T13:15:02Z",
    "thumb": "https://i.ytimg.com/vi/-wiukhZDXxk/mqdefault.jpg",
-   "views": 504,
+   "views": 513,
    "likes": 5,
    "comments": 1
   },
@@ -317,6 +317,11 @@
    "videos": 36
   },
   "2026-12-22": {
+   "subs": 18,
+   "views": 18080,
+   "videos": 37
+  },
+  "2026-12-23": {
    "subs": 18,
    "views": 18080,
    "videos": 37
@@ -2126,6 +2131,11 @@
      "views": 11,
      "likes": 1,
      "comments": 2
+    },
+    "2026-12-23": {
+     "views": 11,
+     "likes": 1,
+     "comments": 2
     }
    },
    "first24": 4,
@@ -2224,6 +2234,11 @@
      "views": 1205,
      "likes": 5,
      "comments": 1
+    },
+    "2026-12-23": {
+     "views": 1205,
+     "likes": 5,
+     "comments": 1
     }
    },
    "first24": 1123,
@@ -2317,6 +2332,11 @@
      "views": 644,
      "likes": 4,
      "comments": 1
+    },
+    "2026-12-23": {
+     "views": 644,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 421,
@@ -2405,6 +2425,11 @@
      "views": 530,
      "likes": 5,
      "comments": 1
+    },
+    "2026-12-23": {
+     "views": 530,
+     "likes": 5,
+     "comments": 1
     }
    },
    "first24": 451,
@@ -2488,6 +2513,11 @@
      "views": 1155,
      "likes": 10,
      "comments": 2
+    },
+    "2026-12-23": {
+     "views": 1155,
+     "likes": 10,
+     "comments": 2
     }
    },
    "first24": 743,
@@ -2551,6 +2581,11 @@
      "views": 1237,
      "likes": 8,
      "comments": 1
+    },
+    "2026-12-23": {
+     "views": 1237,
+     "likes": 8,
+     "comments": 1
     }
    },
    "first24": null,
@@ -2601,6 +2636,11 @@
      "comments": 1
     },
     "2026-12-22": {
+     "views": 709,
+     "likes": 4,
+     "comments": 1
+    },
+    "2026-12-23": {
      "views": 709,
      "likes": 4,
      "comments": 1
@@ -2657,6 +2697,11 @@
      "views": 614,
      "likes": 2,
      "comments": 1
+    },
+    "2026-12-23": {
+     "views": 614,
+     "likes": 2,
+     "comments": 1
     }
    },
    "first24": 484,
@@ -2685,6 +2730,11 @@
      "views": 668,
      "likes": 6,
      "comments": 1
+    },
+    "2026-12-23": {
+     "views": 668,
+     "likes": 6,
+     "comments": 1
     }
    },
    "first24": 593,
@@ -2708,6 +2758,11 @@
      "views": 607,
      "likes": 3,
      "comments": 1
+    },
+    "2026-12-23": {
+     "views": 607,
+     "likes": 3,
+     "comments": 1
     }
    },
    "first24": 608,
@@ -2726,6 +2781,11 @@
      "views": 1120,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-23": {
+     "views": 1120,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 1120,
@@ -2737,6 +2797,11 @@
    "daily": {
     "2026-12-22": {
      "views": 504,
+     "likes": 5,
+     "comments": 1
+    },
+    "2026-12-23": {
+     "views": 513,
      "likes": 5,
      "comments": 1
     }
