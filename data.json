@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T16:44:49.319Z",
+ "updatedAt": "2026-12-23T16:54:51.483Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 18,
-  "views": 19241,
+  "views": 19197,
   "videos": 38
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Ye Chidiya ULTA Bhi Udd Sakti Hai! 🐦⏪ | उल्टा उड़ने वाली चिड़िया #shorts",
    "published": "2026-12-23T13:15:28Z",
    "thumb": "https://i.ytimg.com/vi/o0ie9JSLmLg/mqdefault.jpg",
-   "views": 259,
+   "views": 277,
    "likes": 2,
    "comments": 0
   },
@@ -25,7 +25,7 @@
    "title": "Ungli Chatkane Se Gathiya Hota Hai? 🤞😳 | उंगली चटकाने की आवाज़ क्यों आती है #shorts",
    "published": "2026-12-22T13:15:02Z",
    "thumb": "https://i.ytimg.com/vi/-wiukhZDXxk/mqdefault.jpg",
-   "views": 1121,
+   "views": 1122,
    "likes": 6,
    "comments": 1
   },
@@ -323,7 +323,7 @@
   },
   "2026-12-23": {
    "subs": 18,
-   "views": 19241,
+   "views": 19197,
    "videos": 38
   }
  },
@@ -2801,7 +2801,7 @@
      "comments": 1
     },
     "2026-12-23": {
-     "views": 1121,
+     "views": 1122,
      "likes": 6,
      "comments": 1
     }
@@ -2814,7 +2814,7 @@
    "published": "2026-12-23T13:15:28Z",
    "daily": {
     "2026-12-23": {
-     "views": 259,
+     "views": 277,
      "likes": 2,
      "comments": 0
     }
