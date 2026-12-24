@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:10:31.033Z",
+ "updatedAt": "2026-12-24T13:20:33.575Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 18,
   "views": 19855,
-  "videos": 38
+  "videos": 39
  },
  "videos": [
+  {
+   "id": "j7JdistL9FM",
+   "title": "Duniya Ka Sabse Bada Registan BARF Ka Hai! 🧊🏜️ | सबसे बड़ा रेगिस्तान #shorts",
+   "published": "2026-12-24T13:15:33Z",
+   "thumb": "https://i.ytimg.com/vi/j7JdistL9FM/mqdefault.jpg",
+   "views": 17,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "o0ie9JSLmLg",
    "title": "Ye Chidiya ULTA Bhi Udd Sakti Hai! 🐦⏪ | उल्टा उड़ने वाली चिड़िया #shorts",
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/rS8X-elsReg/mqdefault.jpg",
    "views": 645,
    "likes": 4,
-   "comments": 1
-  },
-  {
-   "id": "0nwYfFADEmA",
-   "title": "Pen Ke Dhakkan Mein Chhed Kyun Hota Hai? 🖊️😳 | पेन के ढक्कन में छेद #shorts",
-   "published": "2026-12-05T13:45:03Z",
-   "thumb": "https://i.ytimg.com/vi/0nwYfFADEmA/mqdefault.jpg",
-   "views": 1205,
-   "likes": 5,
    "comments": 1
   }
  ],
@@ -329,7 +329,7 @@
   "2026-12-24": {
    "subs": 18,
    "views": 19855,
-   "videos": 38
+   "videos": 39
   }
  },
  "videoHistory": {
@@ -2881,6 +2881,19 @@
     "2026-12-24": {
      "views": 1175,
      "likes": 4,
+     "comments": 0
+    }
+   },
+   "first24": 1175,
+   "first24Missed": false
+  },
+  "j7JdistL9FM": {
+   "title": "Duniya Ka Sabse Bada Registan BARF Ka Hai! 🧊🏜️ | सबसे बड़ा रेगिस्तान #shorts",
+   "published": "2026-12-24T13:15:33Z",
+   "daily": {
+    "2026-12-24": {
+     "views": 17,
+     "likes": 0,
      "comments": 0
     }
    },
