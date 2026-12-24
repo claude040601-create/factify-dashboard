@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T18:22:12.468Z",
+ "updatedAt": "2026-12-24T18:32:14.825Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Duniya Ka Sabse Bada Registan BARF Ka Hai! 🧊🏜️ | सबसे बड़ा रेगिस्तान #shorts",
    "published": "2026-12-24T13:15:33Z",
    "thumb": "https://i.ytimg.com/vi/j7JdistL9FM/mqdefault.jpg",
-   "views": 399,
+   "views": 411,
    "likes": 2,
    "comments": 0
   },
@@ -327,6 +327,11 @@
    "videos": 38
   },
   "2026-12-24": {
+   "subs": 18,
+   "views": 20522,
+   "videos": 39
+  },
+  "2026-12-25": {
    "subs": 18,
    "views": 20522,
    "videos": 39
@@ -2352,6 +2357,11 @@
      "views": 645,
      "likes": 4,
      "comments": 1
+    },
+    "2026-12-25": {
+     "views": 645,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 421,
@@ -2450,6 +2460,11 @@
      "views": 530,
      "likes": 5,
      "comments": 1
+    },
+    "2026-12-25": {
+     "views": 530,
+     "likes": 5,
+     "comments": 1
     }
    },
    "first24": 451,
@@ -2543,6 +2558,11 @@
      "views": 1155,
      "likes": 10,
      "comments": 2
+    },
+    "2026-12-25": {
+     "views": 1155,
+     "likes": 10,
+     "comments": 2
     }
    },
    "first24": 743,
@@ -2616,6 +2636,11 @@
      "views": 1237,
      "likes": 8,
      "comments": 1
+    },
+    "2026-12-25": {
+     "views": 1237,
+     "likes": 8,
+     "comments": 1
     }
    },
    "first24": null,
@@ -2676,6 +2701,11 @@
      "comments": 1
     },
     "2026-12-24": {
+     "views": 709,
+     "likes": 4,
+     "comments": 1
+    },
+    "2026-12-25": {
      "views": 709,
      "likes": 4,
      "comments": 1
@@ -2742,6 +2772,11 @@
      "views": 614,
      "likes": 2,
      "comments": 1
+    },
+    "2026-12-25": {
+     "views": 614,
+     "likes": 2,
+     "comments": 1
     }
    },
    "first24": 484,
@@ -2780,6 +2815,11 @@
      "views": 668,
      "likes": 6,
      "comments": 1
+    },
+    "2026-12-25": {
+     "views": 668,
+     "likes": 6,
+     "comments": 1
     }
    },
    "first24": 593,
@@ -2813,6 +2853,11 @@
      "views": 609,
      "likes": 3,
      "comments": 1
+    },
+    "2026-12-25": {
+     "views": 609,
+     "likes": 3,
+     "comments": 1
     }
    },
    "first24": 608,
@@ -2841,6 +2886,11 @@
      "views": 1187,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-25": {
+     "views": 1187,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 1120,
@@ -2864,6 +2914,11 @@
      "views": 1196,
      "likes": 6,
      "comments": 1
+    },
+    "2026-12-25": {
+     "views": 1196,
+     "likes": 6,
+     "comments": 1
     }
    },
    "first24": 1119,
@@ -2882,6 +2937,11 @@
      "views": 1177,
      "likes": 4,
      "comments": 0
+    },
+    "2026-12-25": {
+     "views": 1177,
+     "likes": 4,
+     "comments": 0
     }
    },
    "first24": 1175,
@@ -2893,6 +2953,11 @@
    "daily": {
     "2026-12-24": {
      "views": 399,
+     "likes": 2,
+     "comments": 0
+    },
+    "2026-12-25": {
+     "views": 411,
      "likes": 2,
      "comments": 0
     }
