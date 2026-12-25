@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:48:34.868Z",
+ "updatedAt": "2026-12-25T17:58:37.596Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 18,
-  "views": 21134,
+  "views": 21664,
   "videos": 40
  },
  "videos": [
@@ -25,7 +25,7 @@
    "title": "Duniya Ka Sabse Bada Registan BARF Ka Hai! 🧊🏜️ | सबसे बड़ा रेगिस्तान #shorts",
    "published": "2026-12-24T13:15:33Z",
    "thumb": "https://i.ytimg.com/vi/j7JdistL9FM/mqdefault.jpg",
-   "views": 1124,
+   "views": 1123,
    "likes": 9,
    "comments": 1
   },
@@ -333,7 +333,7 @@
   },
   "2026-12-25": {
    "subs": 18,
-   "views": 21134,
+   "views": 21664,
    "videos": 40
   }
  },
@@ -2957,7 +2957,7 @@
      "comments": 0
     },
     "2026-12-25": {
-     "views": 1124,
+     "views": 1123,
      "likes": 9,
      "comments": 1
     }
