@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T13:07:14.742Z",
+ "updatedAt": "2026-12-25T13:17:16.654Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,15 +8,24 @@
  "latest": {
   "subs": 18,
   "views": 21134,
-  "videos": 39
+  "videos": 40
  },
  "videos": [
+  {
+   "id": "Oeey6WCwsDw",
+   "title": "Thand Mein Rongte Khade Kyun Hote Hain? 🥶😳 | रोंगटे खड़े क्यों होते हैं #shorts",
+   "published": "2026-12-25T13:15:15Z",
+   "thumb": "https://i.ytimg.com/vi/Oeey6WCwsDw/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "j7JdistL9FM",
    "title": "Duniya Ka Sabse Bada Registan BARF Ka Hai! 🧊🏜️ | सबसे बड़ा रेगिस्तान #shorts",
    "published": "2026-12-24T13:15:33Z",
    "thumb": "https://i.ytimg.com/vi/j7JdistL9FM/mqdefault.jpg",
-   "views": 1122,
+   "views": 1123,
    "likes": 9,
    "comments": 1
   },
@@ -34,7 +43,7 @@
    "title": "Ungli Chatkane Se Gathiya Hota Hai? 🤞😳 | उंगली चटकाने की आवाज़ क्यों आती है #shorts",
    "published": "2026-12-22T13:15:02Z",
    "thumb": "https://i.ytimg.com/vi/-wiukhZDXxk/mqdefault.jpg",
-   "views": 1201,
+   "views": 1203,
    "likes": 6,
    "comments": 2
   },
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/50vviZR5Cfk/mqdefault.jpg",
    "views": 530,
    "likes": 5,
-   "comments": 1
-  },
-  {
-   "id": "rS8X-elsReg",
-   "title": "Tum Subah Lambe Aur Raat Ko Chhote Hote Ho! 📏😳 | सुबह लंबे रात को छोटे #shorts",
-   "published": "2026-12-06T13:45:09Z",
-   "thumb": "https://i.ytimg.com/vi/rS8X-elsReg/mqdefault.jpg",
-   "views": 645,
-   "likes": 4,
    "comments": 1
   }
  ],
@@ -334,7 +334,7 @@
   "2026-12-25": {
    "subs": 18,
    "views": 21134,
-   "videos": 39
+   "videos": 40
   }
  },
  "videoHistory": {
@@ -2916,7 +2916,7 @@
      "comments": 1
     },
     "2026-12-25": {
-     "views": 1201,
+     "views": 1203,
      "likes": 6,
      "comments": 2
     }
@@ -2957,9 +2957,22 @@
      "comments": 0
     },
     "2026-12-25": {
-     "views": 1122,
+     "views": 1123,
      "likes": 9,
      "comments": 1
+    }
+   },
+   "first24": 1123,
+   "first24Missed": false
+  },
+  "Oeey6WCwsDw": {
+   "title": "Thand Mein Rongte Khade Kyun Hote Hain? 🥶😳 | रोंगटे खड़े क्यों होते हैं #shorts",
+   "published": "2026-12-25T13:15:15Z",
+   "daily": {
+    "2026-12-25": {
+     "views": 0,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": null,
