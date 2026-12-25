@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T07:05:46.959Z",
+ "updatedAt": "2026-12-25T07:15:48.891Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,9 +16,9 @@
    "title": "Duniya Ka Sabse Bada Registan BARF Ka Hai! 🧊🏜️ | सबसे बड़ा रेगिस्तान #shorts",
    "published": "2026-12-24T13:15:33Z",
    "thumb": "https://i.ytimg.com/vi/j7JdistL9FM/mqdefault.jpg",
-   "views": 1113,
+   "views": 1114,
    "likes": 8,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "o0ie9JSLmLg",
@@ -27,7 +27,7 @@
    "thumb": "https://i.ytimg.com/vi/o0ie9JSLmLg/mqdefault.jpg",
    "views": 1177,
    "likes": 4,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "-wiukhZDXxk",
@@ -36,7 +36,7 @@
    "thumb": "https://i.ytimg.com/vi/-wiukhZDXxk/mqdefault.jpg",
    "views": 1198,
    "likes": 6,
-   "comments": 1
+   "comments": 2
   },
   {
    "id": "JbUkzIK6UQw",
@@ -45,7 +45,7 @@
    "thumb": "https://i.ytimg.com/vi/JbUkzIK6UQw/mqdefault.jpg",
    "views": 1186,
    "likes": 4,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "ulvEVxsew9U",
@@ -54,7 +54,7 @@
    "thumb": "https://i.ytimg.com/vi/ulvEVxsew9U/mqdefault.jpg",
    "views": 609,
    "likes": 3,
-   "comments": 1
+   "comments": 2
   },
   {
    "id": "gRW73Ob9HnY",
@@ -2857,7 +2857,7 @@
     "2026-12-25": {
      "views": 609,
      "likes": 3,
-     "comments": 1
+     "comments": 2
     }
    },
    "first24": 608,
@@ -2890,7 +2890,7 @@
     "2026-12-25": {
      "views": 1186,
      "likes": 4,
-     "comments": 0
+     "comments": 1
     }
    },
    "first24": 1120,
@@ -2918,7 +2918,7 @@
     "2026-12-25": {
      "views": 1198,
      "likes": 6,
-     "comments": 1
+     "comments": 2
     }
    },
    "first24": 1119,
@@ -2941,7 +2941,7 @@
     "2026-12-25": {
      "views": 1177,
      "likes": 4,
-     "comments": 0
+     "comments": 1
     }
    },
    "first24": 1175,
@@ -2957,9 +2957,9 @@
      "comments": 0
     },
     "2026-12-25": {
-     "views": 1113,
+     "views": 1114,
      "likes": 8,
-     "comments": 0
+     "comments": 1
     }
    },
    "first24": null,
