@@ -1,4 +1,4 @@
-/* Upload plan from Factify_Hindi_Tracker.xlsx (synced 19 Dec 2026). From 12 Dec: 1 Short/day at 6:45 PM IST. status: Posted / Scheduled (uploaded + scheduled on YouTube) / Ready / Script */
+/* Upload plan from Factify_Hindi_Tracker.xlsx (synced 25 Dec 2026). From 12 Dec: 1 Short/day at 6:45 PM IST. status: Posted / Scheduled (uploaded + scheduled on YouTube) / Ready / Script */
 const SCHEDULE = [
 {"n":1,"date":"2026-11-14","time":"17:30","title":"Agar Earth 1 Second Ke Liye Ruk Jaaye","status":"Posted"},
 {"n":2,"date":"2026-11-15","time":"17:30","title":"Chai India Mein Kaise Aayi?","status":"Posted"},
@@ -33,7 +33,20 @@ const SCHEDULE = [
 {"n":31,"date":"2026-12-12","time":"18:45","title":"Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain?","status":"Posted"},
 {"n":32,"date":"2026-12-13","time":"18:45","title":"Doodh Ubal Kar Kyun Girta Hai?","status":"Posted"},
 {"n":33,"date":"2026-12-14","time":"18:45","title":"Brain Freeze Kyun Hota Hai?","status":"Posted"},
-{"n":34,"date":"2026-12-19","time":"18:45","title":"Sote Waqt Girne Wala Jhatka Kyun Aata Hai?","status":"Scheduled"},
-{"n":35,"date":"2026-12-20","time":"18:45","title":"Jamhai Dekhte Hi Kyun Aa Jaati Hai?","status":"Scheduled"},
-{"n":36,"date":"2026-12-21","time":"18:45","title":"Hichki Kyun Aati Hai? Koi Yaad Nahi Kar Raha!","status":"Scheduled"}
+{"n":34,"date":"2026-12-19","time":"18:45","title":"Sote Waqt Girne Wala Jhatka Kyun Aata Hai?","status":"Posted"},
+{"n":35,"date":"2026-12-20","time":"18:45","title":"Jamhai Dekhte Hi Kyun Aa Jaati Hai?","status":"Posted"},
+{"n":36,"date":"2026-12-21","time":"18:45","title":"Hichki Kyun Aati Hai? Koi Yaad Nahi Kar Raha!","status":"Posted"},
+{"n":37,"date":"2026-12-22","time":"18:45","title":"Ungli Chatkane Se Gathiya Hota Hai?","status":"Posted"},
+{"n":38,"date":"2026-12-23","time":"18:45","title":"Ye Chidiya ULTA Bhi Udd Sakti Hai!","status":"Posted"},
+{"n":39,"date":"2026-12-24","time":"18:45","title":"Duniya Ka Sabse Bada Registan BARF Ka Hai!","status":"Posted"},
+{"n":40,"date":"2026-12-25","time":"18:45","title":"Thand Mein Rongte Khade Kyun Hote Hain?","status":"Scheduled"},
+{"n":41,"date":"2026-12-26","time":"18:45","title":"Khud Ko Gudgudi Kyun Nahi Hoti?","status":"Scheduled"},
+{"n":42,"date":"2026-12-27","time":"18:45","title":"Kata Seb Bhura Kyun Hota Hai? Iron Nahi!","status":"Scheduled"},
+{"n":43,"date":"2026-12-28","time":"18:45","title":"Tumhari Ring Finger Akele Nahi Uthti!","status":"Scheduled"},
+{"n":44,"date":"2026-12-29","time":"18:45","title":"Chips Ke Packet Mein Aadhi Hawa!","status":"Scheduled"},
+{"n":45,"date":"2026-12-30","time":"18:45","title":"Tongue Map Yaad Hai? Wo Galat Tha!","status":"Scheduled"},
+{"n":46,"date":"2026-12-31","time":"18:45","title":"Machhar Sirf Tumhe Kyun Kaatte Hain?","status":"Scheduled"},
+{"n":47,"date":"2027-01-01","time":"18:45","title":"Sneezing with eyes open — eyes don't pop out","status":"Script"},
+{"n":48,"date":"2027-01-02","time":"18:45","title":"Eye floaters are inside the eye","status":"Script"},
+{"n":49,"date":"2027-01-03","time":"18:45","title":"Can't taste food with nose shut (smell = flavour)","status":"Script"}
 ];
