@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T13:13:46.782Z",
+ "updatedAt": "2026-12-26T13:23:48.887Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,15 +8,24 @@
  "latest": {
   "subs": 19,
   "views": 22753,
-  "videos": 40
+  "videos": 41
  },
  "videos": [
+  {
+   "id": "FuON2j_Fqw8",
+   "title": "Khud Ko Gudgudi Kyun Nahi Hoti? 🪶😂 | खुद को गुदगुदी क्यों नहीं होती #shorts",
+   "published": "2026-12-26T13:15:29Z",
+   "thumb": "https://i.ytimg.com/vi/FuON2j_Fqw8/mqdefault.jpg",
+   "views": 16,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "Oeey6WCwsDw",
    "title": "Thand Mein Rongte Khade Kyun Hote Hain? 🥶😳 | रोंगटे खड़े क्यों होते हैं #shorts",
    "published": "2026-12-25T13:15:15Z",
    "thumb": "https://i.ytimg.com/vi/Oeey6WCwsDw/mqdefault.jpg",
-   "views": 1128,
+   "views": 1127,
    "likes": 4,
    "comments": 1
   },
@@ -109,15 +118,6 @@
    "views": 1155,
    "likes": 10,
    "comments": 2
-  },
-  {
-   "id": "50vviZR5Cfk",
-   "title": "Pyaaz Kaatne Pe Aansu Kyun Aate Hain? 🧅😭 | प्याज़ काटने पर आँसू #shorts",
-   "published": "2026-12-07T13:45:15Z",
-   "thumb": "https://i.ytimg.com/vi/50vviZR5Cfk/mqdefault.jpg",
-   "views": 530,
-   "likes": 5,
-   "comments": 1
   }
  ],
  "history": {
@@ -339,7 +339,7 @@
   "2026-12-26": {
    "subs": 19,
    "views": 22753,
-   "videos": 40
+   "videos": 41
   }
  },
  "videoHistory": {
@@ -3035,9 +3035,22 @@
      "comments": 1
     },
     "2026-12-26": {
-     "views": 1128,
+     "views": 1127,
      "likes": 4,
      "comments": 1
+    }
+   },
+   "first24": 1127,
+   "first24Missed": false
+  },
+  "FuON2j_Fqw8": {
+   "title": "Khud Ko Gudgudi Kyun Nahi Hoti? 🪶😂 | खुद को गुदगुदी क्यों नहीं होती #shorts",
+   "published": "2026-12-26T13:15:29Z",
+   "daily": {
+    "2026-12-26": {
+     "views": 16,
+     "likes": 0,
+     "comments": 0
     }
    },
    "first24": null,
