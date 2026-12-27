@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:40:33.077Z",
+ "updatedAt": "2026-12-27T14:50:35.282Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 19,
-  "views": 23583,
+  "views": 23933,
   "videos": 42
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Kata Seb Bhura Kyun Hota Hai? Iron Nahi! 🍎😳 | कटा सेब भूरा क्यों होता है #shorts",
    "published": "2026-12-27T13:15:01Z",
    "thumb": "https://i.ytimg.com/vi/qFrKJ1FBnzM/mqdefault.jpg",
-   "views": 178,
+   "views": 179,
    "likes": 1,
    "comments": 0
   },
@@ -343,7 +343,7 @@
   },
   "2026-12-27": {
    "subs": 19,
-   "views": 23583,
+   "views": 23933,
    "videos": 42
   }
  },
@@ -3126,7 +3126,7 @@
    "published": "2026-12-27T13:15:01Z",
    "daily": {
     "2026-12-27": {
-     "views": 178,
+     "views": 179,
      "likes": 1,
      "comments": 0
     }
