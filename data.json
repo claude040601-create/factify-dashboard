@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:50:35.282Z",
+ "updatedAt": "2026-12-27T14:50:51.280Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 19,
-  "views": 23933,
+  "views": 23583,
   "videos": 42
  },
  "videos": [
@@ -34,7 +34,7 @@
    "title": "Thand Mein Rongte Khade Kyun Hote Hain? 🥶😳 | रोंगटे खड़े क्यों होते हैं #shorts",
    "published": "2026-12-25T13:15:15Z",
    "thumb": "https://i.ytimg.com/vi/Oeey6WCwsDw/mqdefault.jpg",
-   "views": 1197,
+   "views": 1195,
    "likes": 4,
    "comments": 1
   },
@@ -343,7 +343,7 @@
   },
   "2026-12-27": {
    "subs": 19,
-   "views": 23933,
+   "views": 23583,
    "videos": 42
   }
  },
@@ -3095,7 +3095,7 @@
      "comments": 1
     },
     "2026-12-27": {
-     "views": 1197,
+     "views": 1195,
      "likes": 4,
      "comments": 1
     }
