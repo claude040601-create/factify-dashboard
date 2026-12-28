@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T13:06:48.060Z",
+ "updatedAt": "2026-12-28T13:16:50.375Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 20,
   "views": 24678,
-  "videos": 42
+  "videos": 43
  },
  "videos": [
+  {
+   "id": "TYlpR5r3jjQ",
+   "title": "Tumhari Ring Finger Akele Nahi Uthti! 🖐️😳 | रिंग फिंगर अकेले क्यों नहीं उठती #shorts",
+   "published": "2026-12-28T13:15:39Z",
+   "thumb": "https://i.ytimg.com/vi/TYlpR5r3jjQ/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "qFrKJ1FBnzM",
    "title": "Kata Seb Bhura Kyun Hota Hai? Iron Nahi! 🍎😳 | कटा सेब भूरा क्यों होता है #shorts",
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/p8h36JPlNAQ/mqdefault.jpg",
    "views": 709,
    "likes": 4,
-   "comments": 1
-  },
-  {
-   "id": "C8UkN6fvNhk",
-   "title": "Paani Mein Ungliyan Jhurridaar Kyun Hoti Hain? 🖐️😳 | पानी में उंगलियाँ क्यों सिकुड़ती हैं #shorts",
-   "published": "2026-12-12T13:15:38Z",
-   "thumb": "https://i.ytimg.com/vi/C8UkN6fvNhk/mqdefault.jpg",
-   "views": 1237,
-   "likes": 8,
    "comments": 1
   }
  ],
@@ -349,7 +349,7 @@
   "2026-12-28": {
    "subs": 20,
    "views": 24678,
-   "videos": 42
+   "videos": 43
   }
  },
  "videoHistory": {
@@ -3193,6 +3193,19 @@
     "2026-12-28": {
      "views": 959,
      "likes": 6,
+     "comments": 0
+    }
+   },
+   "first24": 959,
+   "first24Missed": false
+  },
+  "TYlpR5r3jjQ": {
+   "title": "Tumhari Ring Finger Akele Nahi Uthti! 🖐️😳 | रिंग फिंगर अकेले क्यों नहीं उठती #shorts",
+   "published": "2026-12-28T13:15:39Z",
+   "daily": {
+    "2026-12-28": {
+     "views": 0,
+     "likes": 0,
      "comments": 0
     }
    },
