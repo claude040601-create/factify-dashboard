@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:24:34.963Z",
+ "updatedAt": "2026-12-29T18:34:37.048Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -34,7 +34,7 @@
    "title": "Kata Seb Bhura Kyun Hota Hai? Iron Nahi! 🍎😳 | कटा सेब भूरा क्यों होता है #shorts",
    "published": "2026-12-27T13:15:01Z",
    "thumb": "https://i.ytimg.com/vi/qFrKJ1FBnzM/mqdefault.jpg",
-   "views": 1169,
+   "views": 1168,
    "likes": 6,
    "comments": 0
   },
@@ -352,6 +352,11 @@
    "videos": 43
   },
   "2026-12-29": {
+   "subs": 21,
+   "views": 26256,
+   "videos": 44
+  },
+  "2026-12-30": {
    "subs": 21,
    "views": 26256,
    "videos": 44
@@ -2867,6 +2872,11 @@
      "views": 614,
      "likes": 2,
      "comments": 1
+    },
+    "2026-12-30": {
+     "views": 614,
+     "likes": 2,
+     "comments": 1
     }
    },
    "first24": 484,
@@ -2930,6 +2940,11 @@
      "views": 668,
      "likes": 6,
      "comments": 1
+    },
+    "2026-12-30": {
+     "views": 668,
+     "likes": 6,
+     "comments": 1
     }
    },
    "first24": 593,
@@ -2988,6 +3003,11 @@
      "views": 613,
      "likes": 3,
      "comments": 2
+    },
+    "2026-12-30": {
+     "views": 613,
+     "likes": 3,
+     "comments": 2
     }
    },
    "first24": 608,
@@ -3041,6 +3061,11 @@
      "views": 1188,
      "likes": 4,
      "comments": 1
+    },
+    "2026-12-30": {
+     "views": 1188,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 1120,
@@ -3089,6 +3114,11 @@
      "views": 1211,
      "likes": 6,
      "comments": 2
+    },
+    "2026-12-30": {
+     "views": 1211,
+     "likes": 6,
+     "comments": 2
     }
    },
    "first24": 1119,
@@ -3132,6 +3162,11 @@
      "views": 1184,
      "likes": 4,
      "comments": 1
+    },
+    "2026-12-30": {
+     "views": 1184,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 1175,
@@ -3170,6 +3205,11 @@
      "views": 1169,
      "likes": 10,
      "comments": 1
+    },
+    "2026-12-30": {
+     "views": 1169,
+     "likes": 10,
+     "comments": 1
     }
    },
    "first24": 1123,
@@ -3203,6 +3243,11 @@
      "views": 1198,
      "likes": 4,
      "comments": 1
+    },
+    "2026-12-30": {
+     "views": 1198,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 1127,
@@ -3231,6 +3276,11 @@
      "views": 1060,
      "likes": 2,
      "comments": 0
+    },
+    "2026-12-30": {
+     "views": 1060,
+     "likes": 2,
+     "comments": 0
     }
    },
    "first24": 1040,
@@ -3254,6 +3304,11 @@
      "views": 1169,
      "likes": 6,
      "comments": 0
+    },
+    "2026-12-30": {
+     "views": 1168,
+     "likes": 6,
+     "comments": 0
     }
    },
    "first24": 959,
@@ -3272,6 +3327,11 @@
      "views": 1134,
      "likes": 3,
      "comments": 0
+    },
+    "2026-12-30": {
+     "views": 1134,
+     "likes": 3,
+     "comments": 0
     }
    },
    "first24": 1137,
@@ -3282,6 +3342,11 @@
    "published": "2026-12-29T13:15:36Z",
    "daily": {
     "2026-12-29": {
+     "views": 342,
+     "likes": 3,
+     "comments": 0
+    },
+    "2026-12-30": {
      "views": 342,
      "likes": 3,
      "comments": 0
