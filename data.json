@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T13:09:48.735Z",
+ "updatedAt": "2026-12-30T13:19:50.915Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,9 +8,18 @@
  "latest": {
   "subs": 21,
   "views": 27009,
-  "videos": 44
+  "videos": 45
  },
  "videos": [
+  {
+   "id": "_Ks9HBPGQ2c",
+   "title": "Tongue Map Yaad Hai? Wo Galat Tha! 👅❌ | जीभ का टेस्ट मैप गलत है #shorts",
+   "published": "2026-12-30T13:15:11Z",
+   "thumb": "https://i.ytimg.com/vi/_Ks9HBPGQ2c/mqdefault.jpg",
+   "views": 3,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "Y2b1HMzLHic",
    "title": "Chips Ke Packet Mein Aadhi Hawa! 🥔😳 | चिप्स के पैकेट में हवा क्यों #shorts",
@@ -108,15 +117,6 @@
    "thumb": "https://i.ytimg.com/vi/gRW73Ob9HnY/mqdefault.jpg",
    "views": 668,
    "likes": 6,
-   "comments": 1
-  },
-  {
-   "id": "frfGB18UyAI",
-   "title": "Brain Freeze Kyun Hota Hai? 🍦🥶 | ब्रेन फ्रीज़ क्यों होता है #shorts",
-   "published": "2026-12-14T13:15:32Z",
-   "thumb": "https://i.ytimg.com/vi/frfGB18UyAI/mqdefault.jpg",
-   "views": 614,
-   "likes": 2,
    "comments": 1
   }
  ],
@@ -359,7 +359,7 @@
   "2026-12-30": {
    "subs": 21,
    "views": 27009,
-   "videos": 44
+   "videos": 45
   }
  },
  "videoHistory": {
@@ -3349,6 +3349,19 @@
     "2026-12-30": {
      "views": 1108,
      "likes": 7,
+     "comments": 0
+    }
+   },
+   "first24": 1108,
+   "first24Missed": false
+  },
+  "_Ks9HBPGQ2c": {
+   "title": "Tongue Map Yaad Hai? Wo Galat Tha! 👅❌ | जीभ का टेस्ट मैप गलत है #shorts",
+   "published": "2026-12-30T13:15:11Z",
+   "daily": {
+    "2026-12-30": {
+     "views": 3,
+     "likes": 0,
      "comments": 0
     }
    },
