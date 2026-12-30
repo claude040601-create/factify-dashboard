@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T15:00:14.313Z",
+ "updatedAt": "2026-12-30T15:10:16.713Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 21,
-  "views": 27467,
+  "views": 27009,
   "videos": 45
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Tongue Map Yaad Hai? Wo Galat Tha! 👅❌ | जीभ का टेस्ट मैप गलत है #shorts",
    "published": "2026-12-30T13:15:11Z",
    "thumb": "https://i.ytimg.com/vi/_Ks9HBPGQ2c/mqdefault.jpg",
-   "views": 24,
+   "views": 19,
    "likes": 0,
    "comments": 0
   },
@@ -358,7 +358,7 @@
   },
   "2026-12-30": {
    "subs": 21,
-   "views": 27467,
+   "views": 27009,
    "videos": 45
   }
  },
@@ -3360,7 +3360,7 @@
    "published": "2026-12-30T13:15:11Z",
    "daily": {
     "2026-12-30": {
-     "views": 24,
+     "views": 19,
      "likes": 0,
      "comments": 0
     }
