@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T04:33:55.865Z",
+ "updatedAt": "2026-12-31T04:34:10.476Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 21,
-  "views": 27467,
+  "views": 27637,
   "videos": 45
  },
  "videos": [
@@ -25,7 +25,7 @@
    "title": "Chips Ke Packet Mein Aadhi Hawa! 🥔😳 | चिप्स के पैकेट में हवा क्यों #shorts",
    "published": "2026-12-29T13:15:36Z",
    "thumb": "https://i.ytimg.com/vi/Y2b1HMzLHic/mqdefault.jpg",
-   "views": 1112,
+   "views": 1113,
    "likes": 7,
    "comments": 0
   },
@@ -363,7 +363,7 @@
   },
   "2026-12-31": {
    "subs": 21,
-   "views": 27467,
+   "views": 27637,
    "videos": 45
   }
  },
@@ -3407,7 +3407,7 @@
      "comments": 0
     },
     "2026-12-31": {
-     "views": 1112,
+     "views": 1113,
      "likes": 7,
      "comments": 0
     }
