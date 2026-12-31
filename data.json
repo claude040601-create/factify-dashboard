@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T13:06:19.032Z",
+ "updatedAt": "2026-12-31T13:16:21.296Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -8,15 +8,24 @@
  "latest": {
   "subs": 22,
   "views": 27637,
-  "videos": 45
+  "videos": 46
  },
  "videos": [
+  {
+   "id": "-3-j4kPHxsk",
+   "title": "Machhar Sirf Tumhe Kyun Kaatte Hain? 🦟😤 | मच्छर किसे ज़्यादा काटते हैं #shorts",
+   "published": "2026-12-31T13:15:28Z",
+   "thumb": "https://i.ytimg.com/vi/-3-j4kPHxsk/mqdefault.jpg",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "_Ks9HBPGQ2c",
    "title": "Tongue Map Yaad Hai? Wo Galat Tha! 👅❌ | जीभ का टेस्ट मैप गलत है #shorts",
    "published": "2026-12-30T13:15:11Z",
    "thumb": "https://i.ytimg.com/vi/_Ks9HBPGQ2c/mqdefault.jpg",
-   "views": 172,
+   "views": 188,
    "likes": 0,
    "comments": 0
   },
@@ -34,7 +43,7 @@
    "title": "Tumhari Ring Finger Akele Nahi Uthti! 🖐️😳 | रिंग फिंगर अकेले क्यों नहीं उठती #shorts",
    "published": "2026-12-28T13:15:39Z",
    "thumb": "https://i.ytimg.com/vi/TYlpR5r3jjQ/mqdefault.jpg",
-   "views": 1215,
+   "views": 1214,
    "likes": 3,
    "comments": 0
   },
@@ -79,7 +88,7 @@
    "title": "Ye Chidiya ULTA Bhi Udd Sakti Hai! 🐦⏪ | उल्टा उड़ने वाली चिड़िया #shorts",
    "published": "2026-12-23T13:15:28Z",
    "thumb": "https://i.ytimg.com/vi/o0ie9JSLmLg/mqdefault.jpg",
-   "views": 1185,
+   "views": 1184,
    "likes": 4,
    "comments": 1
   },
@@ -109,15 +118,6 @@
    "views": 613,
    "likes": 3,
    "comments": 2
-  },
-  {
-   "id": "gRW73Ob9HnY",
-   "title": "Sote Waqt Girne Wala Jhatka Kyun Aata Hai? 😴⚡ | सोते वक्त झटका क्यों लगता है #shorts",
-   "published": "2026-12-19T13:15:38Z",
-   "thumb": "https://i.ytimg.com/vi/gRW73Ob9HnY/mqdefault.jpg",
-   "views": 668,
-   "likes": 6,
-   "comments": 1
   }
  ],
  "history": {
@@ -364,7 +364,7 @@
   "2026-12-31": {
    "subs": 22,
    "views": 27637,
-   "videos": 45
+   "videos": 46
   }
  },
  "videoHistory": {
@@ -3194,7 +3194,7 @@
      "comments": 1
     },
     "2026-12-31": {
-     "views": 1185,
+     "views": 1184,
      "likes": 4,
      "comments": 1
     }
@@ -3384,7 +3384,7 @@
      "comments": 0
     },
     "2026-12-31": {
-     "views": 1215,
+     "views": 1214,
      "likes": 3,
      "comments": 0
     }
@@ -3425,7 +3425,20 @@
      "comments": 0
     },
     "2026-12-31": {
-     "views": 172,
+     "views": 188,
+     "likes": 0,
+     "comments": 0
+    }
+   },
+   "first24": 188,
+   "first24Missed": false
+  },
+  "-3-j4kPHxsk": {
+   "title": "Machhar Sirf Tumhe Kyun Kaatte Hain? 🦟😤 | मच्छर किसे ज़्यादा काटते हैं #shorts",
+   "published": "2026-12-31T13:15:28Z",
+   "daily": {
+    "2026-12-31": {
+     "views": 0,
      "likes": 0,
      "comments": 0
     }
