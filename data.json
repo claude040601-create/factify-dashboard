@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:27:42.859Z",
+ "updatedAt": "2026-12-31T18:37:44.858Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Machhar Sirf Tumhe Kyun Kaatte Hain? 🦟😤 | मच्छर किसे ज़्यादा काटते हैं #shorts",
    "published": "2026-12-31T13:15:28Z",
    "thumb": "https://i.ytimg.com/vi/-3-j4kPHxsk/mqdefault.jpg",
-   "views": 342,
+   "views": 369,
    "likes": 6,
    "comments": 0
   },
@@ -362,6 +362,11 @@
    "videos": 45
   },
   "2026-12-31": {
+   "subs": 23,
+   "views": 27689,
+   "videos": 46
+  },
+  "2027-01-01": {
    "subs": 23,
    "views": 27689,
    "videos": 46
@@ -3023,6 +3028,11 @@
      "views": 613,
      "likes": 3,
      "comments": 2
+    },
+    "2027-01-01": {
+     "views": 613,
+     "likes": 3,
+     "comments": 2
     }
    },
    "first24": 608,
@@ -3086,6 +3096,11 @@
      "views": 1188,
      "likes": 4,
      "comments": 1
+    },
+    "2027-01-01": {
+     "views": 1188,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 1120,
@@ -3144,6 +3159,11 @@
      "views": 1213,
      "likes": 6,
      "comments": 2
+    },
+    "2027-01-01": {
+     "views": 1213,
+     "likes": 6,
+     "comments": 2
     }
    },
    "first24": 1119,
@@ -3197,6 +3217,11 @@
      "views": 1185,
      "likes": 4,
      "comments": 1
+    },
+    "2027-01-01": {
+     "views": 1185,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 1175,
@@ -3245,6 +3270,11 @@
      "views": 1170,
      "likes": 10,
      "comments": 1
+    },
+    "2027-01-01": {
+     "views": 1170,
+     "likes": 10,
+     "comments": 1
     }
    },
    "first24": 1123,
@@ -3288,6 +3318,11 @@
      "views": 1198,
      "likes": 4,
      "comments": 1
+    },
+    "2027-01-01": {
+     "views": 1198,
+     "likes": 4,
+     "comments": 1
     }
    },
    "first24": 1127,
@@ -3326,6 +3361,11 @@
      "views": 1060,
      "likes": 3,
      "comments": 0
+    },
+    "2027-01-01": {
+     "views": 1060,
+     "likes": 3,
+     "comments": 0
     }
    },
    "first24": 1040,
@@ -3359,6 +3399,11 @@
      "views": 1170,
      "likes": 6,
      "comments": 0
+    },
+    "2027-01-01": {
+     "views": 1170,
+     "likes": 6,
+     "comments": 0
     }
    },
    "first24": 959,
@@ -3387,6 +3432,11 @@
      "views": 1222,
      "likes": 3,
      "comments": 0
+    },
+    "2027-01-01": {
+     "views": 1222,
+     "likes": 3,
+     "comments": 0
     }
    },
    "first24": 1137,
@@ -3410,6 +3460,11 @@
      "views": 1137,
      "likes": 7,
      "comments": 0
+    },
+    "2027-01-01": {
+     "views": 1137,
+     "likes": 7,
+     "comments": 0
     }
    },
    "first24": 1108,
@@ -3428,6 +3483,11 @@
      "views": 212,
      "likes": 1,
      "comments": 0
+    },
+    "2027-01-01": {
+     "views": 212,
+     "likes": 1,
+     "comments": 0
     }
    },
    "first24": 188,
@@ -3439,6 +3499,11 @@
    "daily": {
     "2026-12-31": {
      "views": 342,
+     "likes": 6,
+     "comments": 0
+    },
+    "2027-01-01": {
+     "views": 369,
      "likes": 6,
      "comments": 0
     }
