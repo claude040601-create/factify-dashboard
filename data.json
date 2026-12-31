@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T18:17:40.714Z",
+ "updatedAt": "2026-12-31T18:27:42.859Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,8 +16,8 @@
    "title": "Machhar Sirf Tumhe Kyun Kaatte Hain? 🦟😤 | मच्छर किसे ज़्यादा काटते हैं #shorts",
    "published": "2026-12-31T13:15:28Z",
    "thumb": "https://i.ytimg.com/vi/-3-j4kPHxsk/mqdefault.jpg",
-   "views": 333,
-   "likes": 4,
+   "views": 342,
+   "likes": 6,
    "comments": 0
   },
   {
@@ -25,7 +25,7 @@
    "title": "Tongue Map Yaad Hai? Wo Galat Tha! 👅❌ | जीभ का टेस्ट मैप गलत है #shorts",
    "published": "2026-12-30T13:15:11Z",
    "thumb": "https://i.ytimg.com/vi/_Ks9HBPGQ2c/mqdefault.jpg",
-   "views": 191,
+   "views": 212,
    "likes": 1,
    "comments": 0
   },
@@ -34,7 +34,7 @@
    "title": "Chips Ke Packet Mein Aadhi Hawa! 🥔😳 | चिप्स के पैकेट में हवा क्यों #shorts",
    "published": "2026-12-29T13:15:36Z",
    "thumb": "https://i.ytimg.com/vi/Y2b1HMzLHic/mqdefault.jpg",
-   "views": 1134,
+   "views": 1137,
    "likes": 7,
    "comments": 0
   },
@@ -3407,7 +3407,7 @@
      "comments": 0
     },
     "2026-12-31": {
-     "views": 1134,
+     "views": 1137,
      "likes": 7,
      "comments": 0
     }
@@ -3425,7 +3425,7 @@
      "comments": 0
     },
     "2026-12-31": {
-     "views": 191,
+     "views": 212,
      "likes": 1,
      "comments": 0
     }
@@ -3438,8 +3438,8 @@
    "published": "2026-12-31T13:15:28Z",
    "daily": {
     "2026-12-31": {
-     "views": 333,
-     "likes": 4,
+     "views": 342,
+     "likes": 6,
      "comments": 0
     }
    },
