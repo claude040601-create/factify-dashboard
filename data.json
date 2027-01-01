@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T16:33:19.523Z",
+ "updatedAt": "2027-01-01T16:43:21.648Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,7 +7,7 @@
  },
  "latest": {
   "subs": 23,
-  "views": 29124,
+  "views": 28657,
   "videos": 47
  },
  "videos": [
@@ -16,7 +16,7 @@
    "title": "Chheenk Aaye Toh Aankh Khuli Rakh Ke Dikhao! 🤧👀 | छींक में आंख क्यों बंद होती है #shorts",
    "published": "2027-01-01T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/pDQPyfut-fs/mqdefault.jpg",
-   "views": 336,
+   "views": 343,
    "likes": 3,
    "comments": 1
   },
@@ -70,7 +70,7 @@
    "title": "Khud Ko Gudgudi Kyun Nahi Hoti? 🪶😂 | खुद को गुदगुदी क्यों नहीं होती #shorts",
    "published": "2026-12-26T13:15:29Z",
    "thumb": "https://i.ytimg.com/vi/FuON2j_Fqw8/mqdefault.jpg",
-   "views": 1064,
+   "views": 1065,
    "likes": 3,
    "comments": 1
   },
@@ -368,7 +368,7 @@
   },
   "2027-01-01": {
    "subs": 23,
-   "views": 29124,
+   "views": 28657,
    "videos": 47
   }
  },
@@ -3363,7 +3363,7 @@
      "comments": 0
     },
     "2027-01-01": {
-     "views": 1064,
+     "views": 1065,
      "likes": 3,
      "comments": 1
     }
@@ -3516,7 +3516,7 @@
    "published": "2027-01-01T13:15:38Z",
    "daily": {
     "2027-01-01": {
-     "views": 336,
+     "views": 343,
      "likes": 3,
      "comments": 1
     }
