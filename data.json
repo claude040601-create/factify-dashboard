@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T18:03:38.763Z",
+ "updatedAt": "2027-01-01T18:03:51.483Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -7,8 +7,8 @@
  },
  "latest": {
   "subs": 23,
-  "views": 29124,
-  "videos": 47
+  "views": 28657,
+  "videos": 46
  },
  "videos": [
   {
@@ -16,7 +16,7 @@
    "title": "Chheenk Aaye Toh Aankh Khuli Rakh Ke Dikhao! 🤧👀 | छींक में आंख क्यों बंद होती है #shorts",
    "published": "2027-01-01T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/pDQPyfut-fs/mqdefault.jpg",
-   "views": 429,
+   "views": 424,
    "likes": 3,
    "comments": 1
   },
@@ -368,8 +368,8 @@
   },
   "2027-01-01": {
    "subs": 23,
-   "views": 29124,
-   "videos": 47
+   "views": 28657,
+   "videos": 46
   }
  },
  "videoHistory": {
@@ -3516,7 +3516,7 @@
    "published": "2027-01-01T13:15:38Z",
    "daily": {
     "2027-01-01": {
-     "views": 429,
+     "views": 424,
      "likes": 3,
      "comments": 1
     }
