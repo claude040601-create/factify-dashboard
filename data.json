@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T15:48:59.747Z",
+ "updatedAt": "2027-01-02T15:59:01.656Z",
  "channel": {
   "title": "Factify Hindi",
   "handle": "@FactifyHindiFacts",
@@ -16,7 +16,7 @@
    "title": "Aankhon Ke Saamne Tairte Keede! 👁️😳 | आँखों के सामने तैरते कीड़े क्यों दिखते हैं #shorts",
    "published": "2027-01-02T13:15:39Z",
    "thumb": "https://i.ytimg.com/vi/n8Pcs0HOBVk/mqdefault.jpg",
-   "views": 82,
+   "views": 65,
    "likes": 1,
    "comments": 0
   },
@@ -25,7 +25,7 @@
    "title": "Chheenk Aaye Toh Aankh Khuli Rakh Ke Dikhao! 🤧👀 | छींक में आंख क्यों बंद होती है #shorts",
    "published": "2027-01-01T13:15:38Z",
    "thumb": "https://i.ytimg.com/vi/pDQPyfut-fs/mqdefault.jpg",
-   "views": 1168,
+   "views": 1171,
    "likes": 5,
    "comments": 1
   },
@@ -34,7 +34,7 @@
    "title": "Machhar Sirf Tumhe Kyun Kaatte Hain? 🦟😤 | मच्छर किसे ज़्यादा काटते हैं #shorts",
    "published": "2026-12-31T13:15:28Z",
    "thumb": "https://i.ytimg.com/vi/-3-j4kPHxsk/mqdefault.jpg",
-   "views": 1212,
+   "views": 1210,
    "likes": 11,
    "comments": 3
   },
@@ -3563,7 +3563,7 @@
      "comments": 3
     },
     "2027-01-02": {
-     "views": 1212,
+     "views": 1210,
      "likes": 11,
      "comments": 3
     }
@@ -3581,7 +3581,7 @@
      "comments": 1
     },
     "2027-01-02": {
-     "views": 1168,
+     "views": 1171,
      "likes": 5,
      "comments": 1
     }
@@ -3594,7 +3594,7 @@
    "published": "2027-01-02T13:15:39Z",
    "daily": {
     "2027-01-02": {
-     "views": 82,
+     "views": 65,
      "likes": 1,
      "comments": 0
     }
